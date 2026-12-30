@@ -1,0 +1,6 @@
+"""A strict editor watches the video:  python tools/review.py <reel folder> <video.mp4> [model=gemini-3.6-flash]"""
+import json, os, subprocess, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import gem
+R, V = sys.argv[1:3]; M = sys.argv[3:4] or ['gemini-3.6-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite']; C = json.load(open(f'{R}/reel.json')); s = f'{R}/small.mp4'
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', V, '-vf', 'scale=540:-2', '-c:v', 'libx264', '-crf', '27', '-preset', 'veryfast', '-c:a', 'aac', '-b:a', '96k', s], check=True); u, mt = gem.upload(s, 'video/mp4')
+print(gem.ask_first(M, [{'fileData': {'fileUri': u, 'mimeType': mt}}, {'text': f"""You are a strict editor of short vertical videos. Audience: {C['audience']}. Language: {C['language']}. It must teach: {C['teaches']}. Music is added on upload.
+Briefly: 1) the first 2 s as a scroll-stopper 1-10; 2) retell the story in one sentence; 3) what the viewer LEARNS 1-10, the ending 1-10; 4) at which exact seconds would a viewer lose interest, and why; 5) the voice: any mispronounced, cut, doubled or unnatural word, with its time; 6) any glitch, overlap or unreadable text, with its time; 7) up to 3 fixes that matter."""}]))

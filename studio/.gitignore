@@ -1,0 +1,11 @@
+venv/
+cast/
+sfx/
+__pycache__/
+reels/*/draft/
+reels/*/final/
+reels/*/stills/
+reels/*/master.mp4
+reels/*/small.mp4
+reels/*/vo/mix.wav
+tools/gem_usage.json

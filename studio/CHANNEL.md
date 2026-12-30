@@ -1,0 +1,14 @@
+# The channel
+- Mavzu: kundalik narsalar qanday ishlaydi
+- Who watches: 15-25 yoshli o'zbek yoshlar
+- Language: o'zbekcha (lotin)
+- What each video gives them: bitta oddiy narsaning siri; bugun ishlatsa yoki do'stiga aytib bersa bo'ladi
+- What it leads to (a site, a bot, nothing yet): hozircha hech narsa
+- Characters and their look (docs/cast.png; qavsda dvigateldagi nomi):
+  - Temur (aziz): jingalak jigarrang soch, yashil ko'z, sariq yo'l-yo'l sviter, zaytun shim, qizil krossovka
+  - Lola (malika): malla kalta soch, marjon rang soch tasmasi, binafsha sviter, oq shim, sariq krossovka
+  - Usta Botir (examiner): oppoq soch va mo'ylov, dumaloq tilla ko'zoynak, yashil-moviy kardigan, marjon rang kapalak galstuk
+  - Nilufar opa (ona): tepaga tugilgan soch, oq kardigan, yashil-moviy atlas ko'ylak, yashil sirg'a, qizil tufli
+- Voice: Charon (birinchi filmda tasdiqlanadi)
+- Publishing hour: har kuni 18:00, Toshkent
+- Never: egasidan so'ramasdan internetga yuklanmaydi; topilmagan raqam o'ylab topilmaydi; TestDay qahramonlari ko'rinishi ishlatilmaydi

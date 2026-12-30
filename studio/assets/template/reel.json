@@ -1,0 +1,15 @@
+{
+  "language": "Uzbek (Latin script), Tashkent",
+  "audience": "young people in Uzbekistan who scroll in the evening",
+  "teaches": "a phone that switches off in the cold is not empty: its ions move slowly, and warming it brings the charge back",
+  "voice": "Charon",
+  "scene": "A 12-second 3D animation. A student's phone dies in the snow; we fly into the battery and see why.",
+  "pronounce": "",
+  "lines": [
+    {"id": "hook", "text": "Telefoningiz sovuqda o'chib qoldimi? Zaryadi tugagani yo'q!", "how": "a quick question, then a sure answer, stress \"yo'q\""},
+    {"id": "ions", "text": "Ichida litiy ionlari suyuqlikda suzib yuradi.", "how": "curious, light"},
+    {"id": "cold", "text": "Sovuqda suyuqlik quyuqlashadi, ular zo'rg'a siljiydi.", "how": "slower and heavy on \"zo'rg'a siljiydi\""},
+    {"id": "warm", "text": "Telefonni ichki cho'ntakda isiting, zaryad qaytadi.", "how": "friendly advice, happy end"}
+  ],
+  "captions": {"size": 78, "y": 1432, "color": "#FFB25C"}
+}
