@@ -18,17 +18,17 @@
   },
   {
    "id": "walls",
-   "text": "It has two thin walls, and between them, almost nothing. Not even air!",
+   "text": "There are two thin walls, with almost nothing between them. Not even air!",
    "how": "curious, revealing a secret, amazed at the end"
   },
   {
    "id": "escape",
-   "text": "Heat tries to escape, but there's nothing to carry it across.",
+   "text": "Heat tries to escape, but there's no air to carry it.",
    "how": "vivid, a little dramatic"
   },
   {
    "id": "test",
-   "text": "Test yours: pour in hot tea, wait five minutes, and touch the bottom half.",
+   "text": "Test yours: pour in hot water, wait five minutes, and touch the lower half.",
    "how": "friendly dare, energetic"
   },
   {
