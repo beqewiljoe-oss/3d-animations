@@ -43,3 +43,11 @@ Asosiy ro'yxat shu. Faqat inglizcha qidiruv natijalari; hisoblash usuli yuqorida
 Zaif chiqqanlari (eng ko'p ko'rilgan Shorts, inglizcha qidiruvda): telefon va qo'lqop 2,8 ming; telefon sovuqda 1,9 ming; samolyot oynasi 1,3 ming; kolonka 22 ming; superkley 27 ming; lift nega qulamaydi 11 ming.
 
 Fakt manbalari: changal mashina https://abcnews.go.com/blogs/headlines/2012/10/arcade-claw-games-rigged , https://www.candymachines.com/Setting-Claw-Strength.aspx ; til va muz https://www.livescience.com/32237-will-your-tongue-really-stick-to-a-frozen-flagpole.html ; popkorn yuqorida. Qolganlari ssenariydan oldin tekshiriladi.
+
+## Celebrity greetings (owner's idea, 2026-12-31)
+Working title: Why Celebrities' Greetings Are Super Weird. Status: script shown in chat, waiting for approval.
+- Proof: https://www.youtube.com/watch?v=xcXZflOI2Kc "Why Do We Shake Hands" 19M; https://www.youtube.com/watch?v=EEVIo-4C5SY "Why does Keanu Reeves avoid touching any actresses" 2.8M; https://www.youtube.com/watch?v=2sWKYkBjefA "Strange Greetings Around The World" 187M (channel medians not checked)
+- Air kiss and makeup (one anthropologist's explanation): https://www.refinery29.com/air-kissing-etiquette , https://en.wikipedia.org/wiki/Air_kiss
+- Hover hands, 2019, his reason was not confirmed: https://globalnews.ca/news/5376900/keanu-reeves-photos-with-women
+- Fist bump, about 90% fewer germs than a handshake: https://www.aber.ac.uk/en/news/archive/2014/07/title-153773-en.html
+- Rules: our own characters only, no celebrity likeness, voice or clips.
