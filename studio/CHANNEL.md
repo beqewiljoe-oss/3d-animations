@@ -1,7 +1,7 @@
 # The channel
 - Mavzu: kundalik narsalar qanday ishlaydi
-- Who watches: 15-25 yoshli o'zbek yoshlar
-- Language: har video ikki tilda chiqadi: o'zbekcha (lotin) va inglizcha; ssenariy, ovoz va subtitr alohida, qahramon va sahnalar bir xil
+- Who watches: 15-25 yoshlilar, ingliz tilida ko'radiganlar (avval: o'zbek yoshlari)
+- Language: faqat inglizcha (egasining qarori, 2026-12-31); ssenariy egasiga o'zbekcha tarjimasi bilan ko'rsatiladi
 - What each video gives them: bitta oddiy narsaning siri; bugun ishlatsa yoki do'stiga aytib bersa bo'ladi
 - What it leads to (a site, a bot, nothing yet): hozircha hech narsa
 - Characters and their look (docs/cast.png; qavsda dvigateldagi nomi):

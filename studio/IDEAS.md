@@ -24,3 +24,22 @@ Raqamlar 2026-12-30 kuni YouTube'dan olindi; Shorts sonini YouTube yaxlitlab ber
 - Termos: https://www.explainthatstuff.com/vacuumflasks.html , https://home.howstuffworks.com/thermos.htm/printable
 - Popkorn (180 °C, taxminan 10 bar): https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489
 - Superkley: https://www.chm.bris.ac.uk/motm/superglue/superglueh.htm , https://en.wikipedia.org/wiki/Cyanoacrylate
+
+## Inglizcha kanal uchun saralangan ro'yxat (2026-12-31)
+Asosiy ro'yxat shu. Faqat inglizcha qidiruv natijalari; hisoblash usuli yuqoridagidek. Mavzusi avval chiqqan: termos (tayyor, inglizcha).
+
+| # | Savol | Dalil 1 | Dalil 2 | Nimani ko'rsatamiz (loyiha) | 48 soatdan keyingi natija |
+|---|---|---|---|---|---|
+| 1 | How do claw machines cheat you? | [Zack D. Films](https://www.youtube.com/watch?v=6LE6czht4cA): 10 mln (odatdagisi 2,9 mln, ~3 barobar) | [Nash Knows](https://www.youtube.com/watch?v=p3k1Hrq_mSk): 3,8 mln (odatdagisi 1 050, ~3600 barobar) | Changal ko'pincha ataylab kuchsiz ushlaydi; kuchini egasi sozlaydi | |
+| 2 | Why does popcorn pop? | [Nick Rewind](https://www.youtube.com/watch?v=gqPcQe4gVao): 345,6 mln (odatdagisi 88,5 ming, ~3900 barobar) | [Zack D. Films](https://www.youtube.com/watch?v=0jLD6ryUSCg): 21 mln (odatdagisi 2,9 mln, ~7 barobar) | Don ichidagi suv bug'ga aylanib, qobiqni yoradi | |
+| 3 | Why does your tongue stick to a frozen pole? | [Zack D. Films](https://www.youtube.com/watch?v=SCAt9Gk_kdM): 24,9 mln (odatdagisi 2,9 mln, ~9 barobar) | [Axel and Nyx](https://www.youtube.com/watch?v=N0bD-Has4kk): 39 mln (odatdagisi 132 ming, ~295 barobar; ko'ngilochar video) | Metall issiqni tez tortadi, so'lak muzlaydi; iliq suv qutqaradi | |
+| 4 | Why do onions make you cry? | [Meowcrob](https://www.youtube.com/watch?v=KtUq9Im36eU): 7,4 mln (odatdagisi 24,5 ming, ~300 barobar) | [Smart Nonsense](https://www.youtube.com/watch?v=05eXuhoMvP0): 4,9 mln (odatdagisi 106,5 ming, ~46 barobar) | Kesilgan piyoz gaz chiqaradi, ko'z uni yuvadi | |
+| 5 | How does a lighter make a spark? | [kya](https://www.youtube.com/watch?v=oQRJU2Z8K6U): 18 mln (odatdagisi 120 ming, ~150 barobar) | [G 3D Visual](https://www.youtube.com/watch?v=S_LjtHEILEw): 9,2 mln (odatdagisi 34 ming, ~270 barobar) | Kristallga zarba tokka aylanadi | |
+| 6 | How does a seat belt know you are crashing? | [Zack D. Films](https://www.youtube.com/watch?v=ehXAyMXLsGw): 11 mln (odatdagisi 2,9 mln, ~4 barobar) | [Bad Luck Dept.](https://www.youtube.com/watch?v=imZAxv7uunA): 473 ming (odatdagisi 52,5 ming, 9 barobar) | Keskin to'xtashda mayatnik og'adi va g'altakni qulflaydi | |
+| 7 | How do erasers erase? | [Zack D. Films](https://www.youtube.com/watch?v=UJNXupZou94): 16 mln (odatdagisi 2,9 mln, ~6 barobar) | [Kunal Chak](https://www.youtube.com/watch?v=ZtKQXCsALEA): 833 ming (odatdagisi 37,5 ming, ~22 barobar) | O'chirg'ich grafitni o'ziga yopishtirib oladi | |
+| 8 | How does a fire sprinkler know there is a fire? | [Zack D. Films](https://www.youtube.com/watch?v=5OKnVNMItsM): 5,2 mln (odatdagisi 2,9 mln, ~2 barobar) | [ModernMilt](https://www.youtube.com/watch?v=TsXWz7vOnqw): 1,1 mln (odatdagisi 6 600, ~170 barobar) | Ichidagi shisha kolba issiqdan yoriladi | |
+| 9 | How does a toilet flush? | [Got2Learn](https://www.youtube.com/watch?v=wS2kHeb53M4): 3,6 mln (odatdagisi 90,5 ming, ~40 barobar) | uzun video: [How a Toilet Works](https://www.youtube.com/watch?v=4Q_jpBo6MlE): 701 798 (odatdagisi tekshirilmadi) | Sifon suvni o'zi tortib ketadi | |
+
+Zaif chiqqanlari (eng ko'p ko'rilgan Shorts, inglizcha qidiruvda): telefon va qo'lqop 2,8 ming; telefon sovuqda 1,9 ming; samolyot oynasi 1,3 ming; kolonka 22 ming; superkley 27 ming; lift nega qulamaydi 11 ming.
+
+Fakt manbalari: changal mashina https://abcnews.go.com/blogs/headlines/2012/10/arcade-claw-games-rigged , https://www.candymachines.com/Setting-Claw-Strength.aspx ; til va muz https://www.livescience.com/32237-will-your-tongue-really-stick-to-a-frozen-flagpole.html ; popkorn yuqorida. Qolganlari ssenariydan oldin tekshiriladi.
