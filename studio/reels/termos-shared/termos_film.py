@@ -35,7 +35,7 @@ def half(S, name, P, m, mc):
     """a body of revolution cut open towards the camera; P = closed outline (radius, height)"""
     n = 48; k = len(P); v = [(r * math.cos(a), r * math.sin(a), z) for a in np.linspace(0, math.pi, n) for r, z in P]
     o = mesh_obj(S, name, v, [(i * k + j, i * k + (j + 1) % k, (i + 1) * k + (j + 1) % k, (i + 1) * k + j) for i in range(n - 1) for j in range(k)], m, smooth_=False)
-    c = mesh_obj(S, name + 'c', [(s * r, -.004, z) for s in (1, -1) for r, z in P], [tuple(range(k)), tuple(range(k, 2 * k))], mc, smooth_=False); c.parent = o; return o
+    c = mesh_obj(S, name + 'c', [(s * (r if r > .002 else -.002), -.004 - .0004 * (s > 0), z) for s in (1, -1) for r, z in P], [tuple(range(k)), tuple(range(k, 2 * k))], mc, smooth_=False); c.parent = o; return o
 
 
 class Stage:
@@ -128,11 +128,11 @@ class Cut:
         s.inn = half(S, 'i', [(.001, -2.2), (1.05, -2.2), (1.05, 1.6), (.66, 2.3), (.66, 2.9), (.58, 2.9), (.58, 2.25), (.95, 1.55), (.95, -2.1), (.001, -2.1)], si, s.ic); half(S, 'j', [(.56, 2.9), (.87, 2.9), (.87, 3.0), (.56, 3.0)], simple('jj', CORAL, .4, coat=.4, self_=.2), simple('jc', CORAL, .4, self_=.3))
         G = [(.001, -2.59), (1.44, -2.59), (1.44, 1.74), (.75, 2.43), (.75, 2.88), (.67, 2.88), (.67, 2.31), (1.06, 1.62), (1.06, -2.21), (.001, -2.21)]
         void = simple('void', hexc('050817'), .9); o = half(S, 'v', [(r * .999, z) for r, z in G], void, void); o.location = (0, .03, 0); s.foam = half(S, 'fm', G, simple('foam', hexc('ffb12a'), .9, self_=.2), simple('foamc', hexc('ffbf3f'), .9, bump=.5, scale=6, self_=.35))
-        tm = simple('tea2', hexc('a03c08'), .2, coat=.8, self_=.35); s.tea = half(S, 'te', [(.001, -2.09), (.94, -2.09), (.94, 1.25), (.001, 1.25)], tm, simple('teac', hexc('c04e0c'), .25, coat=.8, self_=.5))
+        tm = simple('tea2', hexc('a03c08'), .2, coat=.8, self_=.35); s.tea = half(S, 'te', [(.001, -2.09), (.94, -2.09), (.94, 1.25), (.001, 1.25)], tm, simple('teac', hexc('c04e0c'), .9, self_=.5))
         bm = simple('bub', hexc('ffb765'), .3, coat=.6, self_=.6); q = np.random.default_rng(6); s.bb = [(o, q.uniform(-.8, .8), q.uniform(0, 1), q.uniform(.03, .08)) for o in many(S, 16, 1, bm)]
         s.bits = [(o, q.choice([-1, 1]), q.uniform(-2.3, 1.5), q.uniform(-1.5, 1.5, 3), q.uniform(.06, .17)) for o in many(S, 40, 1, simple('bit', hexc('ffbf3f'), .9, self_=.3), 8)]
         s.am = simple('air', hexc('7fcaff'), .3, coat=.6, self_=.5); s.air = [(o, i / 60, q.uniform(-.13, .13), q.uniform(0, 1), q.uniform(.07, .12)) for i, o in enumerate(many(S, 60, 1, s.am))]; s.cr = rbox(S, 'cr', (.30, .10, .30), simple('crk', hexc('050817'), .9), loc=(1.5, -.02, -.9), r=.02, rot=(0, .6, 0))
-        s.tm = tm; s.tc = s.tea.children[0].data.materials[0]; s.bub = bm; s.hb = blobs(S, 10); im = simple('ic2', hexc('d8f1ff'), .12, coat=1, self_=.35); q = np.random.default_rng(3)
+        s.tm = tm; s.tc = s.tea.children[0].data.materials[0]; s.tc.node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = 0; s.bub = bm; s.hb = blobs(S, 10); im = simple('ic2', hexc('d8f1ff'), .12, coat=1, self_=.35); q = np.random.default_rng(3)
         s.icu = [(rbox(S, 'icu', (.36, .22, .36), im, r=.05), x, z, a) for x, z, a in ((-.55, .95, .3), (0, 1.05, -.2), (.52, .92, .5), (-.28, .62, .9), (.30, .60, -.6))]
         s.sun = E0(S, 'sun'); sm = emis('sunm', hexc('ffc02e'), 1.5); o = ball(S, 'su', .52, sm, 28); o.parent = s.sun
         for i in range(10): a = i * math.pi / 5; o = rbox(S, 'ray', (.12, .08, .30), sm, loc=(.82 * math.sin(a), 0, .82 * math.cos(a)), r=.03, rot=(0, a, 0)); o.parent = s.sun
