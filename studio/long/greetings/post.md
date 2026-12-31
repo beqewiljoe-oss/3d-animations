@@ -1,6 +1,6 @@
 # Why Celebrities' Greetings Are Super Weird
 
-**File:** `greetings.mp4` · 1920x1080 · 22 minutes · English · subtitles: `captions.srt` · covers: `thumb1.jpg`, `thumb2.jpg`
+**File:** `greetings-youtube.mp4` (too big for GitHub; `greetings-phone.mp4` is the light copy; `full.sh` makes the full one again) · 1920x1080 · 22 minutes · English · subtitles: `captions.srt` · covers: `thumb1.jpg`, `thumb2.jpg`
 
 ## Title
 Why Celebrities' Greetings Are Super Weird

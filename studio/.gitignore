@@ -16,5 +16,6 @@ reels/*/final.done
 long/*/art/*.png
 long/*/voice.wav
 long/*/audio.wav
-long/*/greetings*.mp4
+long/*/greetings.mp4
+long/*/greetings-youtube.mp4
 long/*/vo/*.wav
