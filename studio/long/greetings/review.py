@@ -1,0 +1,3 @@
+import sys,os,base64; D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D+'/../../tools'); import gem
+v=base64.b64encode(open(sys.argv[1],'rb').read()).decode()
+print(gem.ask('gemini-3.6-flash',[{'inlineData':{'mimeType':'video/mp4','data':v}},{'text':'Part of a long YouTube video. Watch with sound. List only concrete faults, each with a time (m:ss): voice hard to hear because of music or effects, an effect that is annoying or too loud, a picture that contradicts the words, words on screen misspelled or covered, awkward cuts in the voice, glitches. Then two sentences: would a 20-year-old keep watching, and what is the weakest moment?'}]))

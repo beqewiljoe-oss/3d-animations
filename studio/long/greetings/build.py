@@ -36,7 +36,7 @@ def strips(ws):
     for a in ws:
         if out[-1] and len(' '.join(w for _,w in out[-1]))+len(a[1])*.5>n/k and len(out)<k: out.append([])
         out[-1].append(a)
-    return [[round(o[0][0]-.05,3),re.sub(r'(?<!\.)[.,;]$','',' '.join(w for _,w in o).strip('"').strip()).replace('--','')] for o in out if o]
+    return [[round(o[0][0]-.05,3),re.sub(r'([,;]|(?<!\.[A-Z])(?<!\.)\.)$','',' '.join(w for _,w in o).strip('"').strip()).replace('--','')] for o in out if o]
 S=[]
 lines=[L for L in lines if L['a']]
 for li,L in enumerate(lines):
