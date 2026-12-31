@@ -12,3 +12,4 @@ tools/gem_usage.json
 reels/*/preview.mp4
 reels/*/*.log
 reels/*/audio.wav
+reels/*/final.done
