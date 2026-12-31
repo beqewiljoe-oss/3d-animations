@@ -1,0 +1,45 @@
+{
+ "language": "Uzbek (Latin script), Tashkent",
+ "audience": "15-25 year olds in Uzbekistan",
+ "teaches": "a thermos keeps tea hot because of the near-vacuum between its two walls; if the outside gets hot, the vacuum is gone",
+ "voice": "Charon",
+ "scene": "A 3D animation. A boy is amazed by hot tea in a thermos; we fly into the wall, see heat fail to cross the vacuum, then test a thermos by touching its lower half.",
+ "pronounce": "",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Termosda isitgich yo'q-ku! Unda nega choy soatlab sovimaydi?",
+   "how": "fast and puzzled, a real question"
+  },
+  {
+   "id": "wrong",
+   "text": "Devori qalin deb o'ylaysizmi? Yo'q!",
+   "how": "teasing question, then a sharp, sure no"
+  },
+  {
+   "id": "walls",
+   "text": "Devori ikki qavat, orasida esa deyarli hech narsa yo'q. Hatto havo ham!",
+   "how": "curious, revealing a secret, amazed at the end"
+  },
+  {
+   "id": "escape",
+   "text": "Issiqlik qochmoqchi bo'ladi, lekin uni o'tkazadigan narsa yo'q.",
+   "how": "vivid, a little dramatic"
+  },
+  {
+   "id": "test",
+   "text": "Termosingizni tekshiring: qaynoq choy quying, besh daqiqadan keyin pastini ushlang.",
+   "how": "friendly dare, energetic"
+  },
+  {
+   "id": "end",
+   "text": "Qizib ketdimi? Demak, orasiga havo kirgan. Endi u termos emas, oddiy idish!",
+   "how": "clear and slightly funny, falls at the end"
+  }
+ ],
+ "captions": {
+  "size": 78,
+  "y": 1432,
+  "color": "#FFB25C"
+ }
+}

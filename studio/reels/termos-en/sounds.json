@@ -1,0 +1,4 @@
+[["whoosh", 0.12, -18], ["thud", "hook:2", -15], ["down", "hook:2", -20], ["pop", "hook:5", -16],
+ ["riser", "ions:0", -22], ["whoosh", "ions:0", -18], ["tick", "ions:2", -20, -0.3], ["tick", "ions:3", -20, 0.3], ["tick", "ions:4", -20],
+ ["boom", "cold:0", -13], ["clang_low", "cold:0", -24], ["thud", "cold:4", -18], ["thud", "cold:5", -17],
+ ["whoosh_soft", "warm:0", -19], ["pop", "warm:3", -15], ["whoosh_up", "warm:4", -20], ["chime", "warm:5", -13]]

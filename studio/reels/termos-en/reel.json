@@ -1,0 +1,45 @@
+{
+ "language": "English, simple international",
+ "audience": "15-25 year olds worldwide",
+ "teaches": "a thermos keeps tea hot because of the near-vacuum between its two walls; if the outside gets hot, the vacuum is gone",
+ "voice": "Charon",
+ "scene": "A 3D animation. A boy is amazed by hot tea in a thermos; we fly into the wall, see heat fail to cross the vacuum, then test a thermos by touching its lower half.",
+ "pronounce": "",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "There's no heater in a thermos! So how does tea stay hot for hours?",
+   "how": "fast and puzzled, a real question"
+  },
+  {
+   "id": "wrong",
+   "text": "Thick walls? Nope!",
+   "how": "teasing question, then a sharp, sure no"
+  },
+  {
+   "id": "walls",
+   "text": "It has two thin walls, and between them, almost nothing. Not even air!",
+   "how": "curious, revealing a secret, amazed at the end"
+  },
+  {
+   "id": "escape",
+   "text": "Heat tries to escape, but there's nothing to carry it across.",
+   "how": "vivid, a little dramatic"
+  },
+  {
+   "id": "test",
+   "text": "Test yours: pour in hot tea, wait five minutes, and touch the bottom half.",
+   "how": "friendly dare, energetic"
+  },
+  {
+   "id": "end",
+   "text": "Is it hot? Then air leaked in. That's not a thermos anymore, just a bottle!",
+   "how": "clear and slightly funny, falls at the end"
+  }
+ ],
+ "captions": {
+  "size": 78,
+  "y": 1432,
+  "color": "#FFB25C"
+ }
+}
