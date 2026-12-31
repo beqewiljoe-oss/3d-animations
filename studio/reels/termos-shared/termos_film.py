@@ -159,7 +159,7 @@ def cutaway(s, t, name):
             sd = 1 if i % 2 else -1; z = -1.75 + .62 * (i // 2); ph = (t - c0) * 1.35 + i * .37
             if t < su - .1:                    # inside: they knock on the inner wall
                 if i < 8: h = abs(math.sin(ph * math.pi)); face(b, (sd * (.70 - .52 * h), -.16, z + .08 * h), .21, 1 - .25 * (1 - h) ** 4, .06 * sd, 0, (1.5, .6, .45) if t < k else (.9, .6, 1.2))
-            elif t > su + .1: h = abs(math.sin(ph * math.pi)); r = .24 * seg(t, su + .1, su + .4); face(b, (sd * (1.82 + .75 * h), -.16, z + .25 + .1 * h), max(.001, r), 1 - .25 * (1 - h) ** 4, -.08 * sd, 0, (.9, .6, 1.2))
+            elif t > su + .1: h = abs(math.sin(ph * math.pi)); r = .24 * seg(t, su + .1, su + .4); face(b, (sd * (1.82 + .42 * h), -.16, z + .25 + .1 * h), max(.001, r), 1 - .25 * (1 - h) ** 4, -.08 * sd, 0, (.9, .6, 1.2))
         if t > su - .15: v = pop(t, su - .1, .3); hide(s.sun, False); s.sun.scale = (v * .95,) * 3; s.sun.location = (-1.45, .6, 3.75); s.sun.rotation_euler = (0, t * .8, 0)
         for i, (o, x, z, a) in enumerate(s.icu):
             t0 = ice - .10 + .07 * i; hide(o, t < t0); q = min(1, max(0, (t - t0) / .30)); o.location = (x, -.10, z + 2.6 * (1 - q * q) + .05 * math.sin(t * 3 + i * 2)); o.rotation_euler = (0, a + .12 * math.sin(t * 2 + i) + 2 * (1 - q), 0)
