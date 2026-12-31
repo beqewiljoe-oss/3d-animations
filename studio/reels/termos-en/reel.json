@@ -27,8 +27,23 @@
    "how": "vivid, a little dramatic"
   },
   {
+   "id": "cold",
+   "text": "A thermos doesn't make heat. It just blocks it. So in summer, ice water stays cold for hours too.",
+   "how": "clever, a small twist, bright on the summer part"
+  },
+  {
+   "id": "history",
+   "text": "And it wasn't even invented for tea! A scientist built it to store super cold liquid gas.",
+   "how": "surprised, telling a secret"
+  },
+  {
+   "id": "leak",
+   "text": "But it has one weak spot: the top! That's where most of the heat gets out. So keep the lid on.",
+   "how": "warning, then friendly advice"
+  },
+  {
    "id": "test",
-   "text": "Test yours: pour in hot water, wait five minutes, and touch the lower half.",
+   "text": "Does yours still work? Pour in hot water, wait five minutes, and touch the lower half.",
    "how": "friendly dare, energetic"
   },
   {
@@ -41,5 +56,63 @@
   "size": 78,
   "y": 1432,
   "color": "#FFB25C"
- }
+ },
+ "joins": [],
+ "tts_model": "gemini-3.1-flash-tts-preview",
+ "clips": [
+  {
+   "id": "hook",
+   "line": "hook",
+   "gap": 0.1,
+   "speed": 1.08
+  },
+  {
+   "id": "wrong",
+   "line": "wrong",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "walls",
+   "line": "walls",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "escape",
+   "line": "escape",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "cold",
+   "line": "cold",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "history",
+   "line": "history",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "leak",
+   "line": "leak",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "test",
+   "line": "test",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "end",
+   "line": "end",
+   "gap": 0.25,
+   "speed": 1.08
+  }
+ ]
 }

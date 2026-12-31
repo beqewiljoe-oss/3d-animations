@@ -27,8 +27,23 @@
    "how": "vivid, a little dramatic"
   },
   {
+   "id": "cold",
+   "text": "Termos choyni isitmaydi, u faqat issiqlikni to'sadi. Shuning uchun yozda muzli suv ham soatlab sovuq turadi.",
+   "how": "clever, a small twist, bright on the summer part"
+  },
+  {
+   "id": "history",
+   "text": "Qizig'i, uni choy uchun o'ylab topishmagan! Olimlar unda o'ta sovuq suyuq gazlarni saqlagan.",
+   "how": "surprised, telling a secret"
+  },
+  {
+   "id": "leak",
+   "text": "Lekin termosning bitta nozik joyi bor: og'zi! Issiqlik eng ko'p o'sha yerdan qochadi. Shuning uchun qopqog'ini ochiq qoldirmang.",
+   "how": "warning, then friendly advice"
+  },
+  {
    "id": "test",
-   "text": "Termosingizni tekshiring: qaynoq suv quying, besh daqiqadan keyin sirtining pastrog'ini ushlang.",
+   "text": "Sizning termosingiz-chi, hali ishlayaptimi? Tekshiring: qaynoq suv quying, besh daqiqadan keyin pastki qismini ushlang.",
    "how": "friendly dare, energetic"
   },
   {
@@ -41,5 +56,64 @@
   "size": 78,
   "y": 1432,
   "color": "#FFB25C"
- }
+ },
+ "joins": [
+  "Demak,"
+ ],
+ "clips": [
+  {
+   "id": "hook",
+   "line": "hook",
+   "gap": 0.1,
+   "speed": 1.08
+  },
+  {
+   "id": "wrong",
+   "line": "wrong",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "walls",
+   "line": "walls",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "escape",
+   "line": "escape",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "cold",
+   "line": "cold",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "history",
+   "line": "history",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "leak",
+   "line": "leak",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "test",
+   "line": "test",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "end",
+   "line": "end",
+   "gap": 0.25,
+   "speed": 1.08
+  }
+ ]
 }

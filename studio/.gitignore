@@ -9,3 +9,6 @@ reels/*/master.mp4
 reels/*/small.mp4
 reels/*/vo/mix.wav
 tools/gem_usage.json
+reels/*/preview.mp4
+reels/*/*.log
+reels/*/audio.wav

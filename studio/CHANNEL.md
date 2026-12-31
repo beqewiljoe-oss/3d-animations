@@ -9,6 +9,7 @@
   - Lola (malika): malla kalta soch, marjon rang soch tasmasi, binafsha sviter, oq shim, sariq krossovka
   - Usta Botir (examiner): oppoq soch va mo'ylov, dumaloq tilla ko'zoynak, yashil-moviy kardigan, marjon rang kapalak galstuk
   - Nilufar opa (ona): tepaga tugilgan soch, oq kardigan, yashil-moviy atlas ko'ylak, yashil sirg'a, qizil tufli
+- Video uzunligi: 40-70 soniya (egasining talabi)
 - Voice: Charon (birinchi filmda tasdiqlanadi)
 - Publishing hour: har kuni 18:00, Toshkent
 - Never: egasidan so'ramasdan internetga yuklanmaydi; topilmagan raqam o'ylab topilmaydi; TestDay qahramonlari ko'rinishi ishlatilmaydi
