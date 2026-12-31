@@ -1,0 +1,107 @@
+{
+ "language": "English, simple international",
+ "audience": "15-25 year olds worldwide",
+ "teaches": "many claw machines are set by the operator to grip strongly only sometimes, so the claw lets go on purpose; watch it play before you pay",
+ "voice": "Charon",
+ "scene": "A 3D comedy. The claw is an actor with a face that performs being weak; plush toys live inside the machine; a boy keeps losing; the claw wins an acting award and drops it.",
+ "pronounce": "",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This claw isn't weak. It's acting!",
+   "how": "like revealing a scandal, amused, fast"
+  },
+  {
+   "id": "job",
+   "text": "Its job? Grab your teddy, get your hopes up, and... oops! Drop it.",
+   "how": "playful, a small pause before the last part"
+  },
+  {
+   "id": "owner",
+   "text": "On many machines, the owner sets the grip. Strong on the way up, weak on the way back. Butterfingers, on purpose!",
+   "how": "confiding, then amused"
+  },
+  {
+   "id": "count",
+   "text": "Some machines even count your tries. One manual said: one winning grab for every eighteen players.",
+   "how": "surprised"
+  },
+  {
+   "id": "rent",
+   "text": "So this teddy? He's not a prize. He's been here since twenty nineteen. He pays rent!",
+   "how": "deadpan joke"
+  },
+  {
+   "id": "skill",
+   "text": "Is it all fake? No. Aim still matters. Even a strong claw can't grab air.",
+   "how": "honest, calmer"
+  },
+  {
+   "id": "tip",
+   "text": "So before you pay, watch someone else play. If the claw keeps letting go in mid-air, keep your money.",
+   "how": "useful friendly advice"
+  },
+  {
+   "id": "end",
+   "text": "And the award for best actor goes to... the claw! And... it dropped it.",
+   "how": "award show host, then flat and dry"
+  }
+ ],
+ "captions": {
+  "size": 78,
+  "y": 1432,
+  "color": "#FFB25C"
+ },
+ "joins": [],
+ "tts_model": "gemini-3.1-flash-tts-preview",
+ "clips": [
+  {
+   "id": "hook",
+   "line": "hook",
+   "gap": 0.1,
+   "speed": 1.08
+  },
+  {
+   "id": "job",
+   "line": "job",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "owner",
+   "line": "owner",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "count",
+   "line": "count",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "rent",
+   "line": "rent",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "skill",
+   "line": "skill",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "tip",
+   "line": "tip",
+   "gap": 0.25,
+   "speed": 1.08
+  },
+  {
+   "id": "end",
+   "line": "end",
+   "gap": 0.25,
+   "speed": 1.08
+  }
+ ]
+}
