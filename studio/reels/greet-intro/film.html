@@ -1,0 +1,50 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:An;src:url(art/anton-latin-400-normal.woff2)}@font-face{font-family:Ty;src:url(art/special-elite-latin-400-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#w{position:absolute;inset:0;overflow:hidden}.a{position:absolute;left:0;top:0;transform-origin:50% 50%;white-space:nowrap}
+img.a{filter:drop-shadow(10px 14px 0 rgba(10,10,30,.32))}.t{font-family:An;text-transform:uppercase;line-height:1;letter-spacing:.5px}
+.strip{padding:14px 34px 20px;clip-path:polygon(0 6%,3% 0,18% 4%,37% 0,61% 5%,82% 0,100% 4%,99% 52%,100% 95%,79% 100%,55% 95%,31% 100%,12% 96%,1% 100%,.8% 50%)}
+.ty{font-family:Ty;font-size:44px;padding:16px 24px 10px;background:#f7f0dc;color:#1a1a2c}
+#g{position:absolute;inset:0;background:url(art/grain.png);mix-blend-mode:normal}svg{position:absolute;inset:0;overflow:visible}</style>
+<div id=w></div><div id=g></div><script>
+const W=document.getElementById('w');let T=0,B=0,out='';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-Math.pow(1-cl(x),3),seg=(a,d)=>eo((T-a)/d),back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const rn=(i)=>{const s=Math.sin(i*127.1+B*311.7)*43758.5;return s-Math.floor(s)-.5};let k=0;
+const put=(h,x,y,r=0,s=1,st='',c='')=>{k++;if(s<=.01)return;out+=`<div class="a ${c}" style="transform:translate(${x+rn(k)*4}px,${y+rn(k+50)*4}px) translate(-50%,-50%) rotate(${r+rn(k+90)*.9}deg) scale(${s});${st}">${h}</div>`};
+const pic=(n,x,y,r=0,s=1,fx=1)=>{k++;out+=`<img class=a src="art/${n}.png" style="transform:translate(${x+rn(k)*4}px,${y+rn(k+50)*4}px) translate(-50%,-50%) rotate(${r+rn(k+90)*.7}deg) scale(${s*fx},${s})">`};
+// a word on a torn strip, landing on its time
+const word=(w,t0,x,y,fs,bg,fg,r=0)=>{if(T<t0)return;const q=cl((T-t0)/.17),s=1.55-.55*back(q);put(w,x,y,r,s,`font-size:${fs}px;background:${bg};color:${fg}`,'t strip')};
+const bg=(c,rays)=>{out+=`<div style="position:absolute;inset:0;background:${c}"></div>`;if(rays){out+=`<svg viewBox="0 0 1080 1920">`;for(let i=0;i<14;i++){const a=i*Math.PI/7+T*.12,b=a+Math.PI/14;out+=`<path fill="${rays}" d="M540 1050L${540+1900*Math.cos(a)} ${1050+1900*Math.sin(a)}L${540+1900*Math.cos(b)} ${1050+1900*Math.sin(b)}Z"/>`}out+='</svg>'}};
+const cam=(z,x=0,y=0,r=0)=>{W.style.transform=`scale(${z}) translate(${x}px,${y}px) rotate(${r}deg)`};
+const shake=(t0,a=16)=>T<t0||T>t0+.35?0:a*(1-(T-t0)/.35)*(rn(777)>0?1:-1);
+const INK='#16182c',CR='#f7f0dc',YE='#ffc42e',RD='#e8432f',TE='#12807c',PK='#ff9fae';
+window.draw=(t,w)=>{T=t;B=Math.floor(t*6);k=0;out='';const c1=w.they-.08,c2=w.and-.08,c3=w.so-.08;
+if(t<c1){bg(YE,'#ffb414');const u=t/c1,g=eo(t/.75);const lean=Math.sin(cl((t-.6)/.5)*Math.PI)*3;
+  pic('kissL',40+165*g-(t>w.nothing?14:0),1090,-4+6*g+lean,1);pic('kissR',1070-150*g+(t>w.nothing?14:0),1085,4-6*g-lean,1);
+  if(t>w.nothing-.05){const p=seg(w.nothing-.05,.28);out+=`<svg viewBox="0 0 1080 1920"><path d="M620 850C470 780 400 960 425 1080S560 1290 640 1170 700 860 540 830" fill=none stroke="${RD}" stroke-width=20 stroke-linecap=round pathLength=1 stroke-dasharray="${p} 2"/></svg>`;
+    const f=cl((t-w.nothing-.05)/.8);pic('1f48b',545,1010+950*f*f,40*f,.62)}
+  put('Celebrities',540,320,-3,1,`font-size:172px;background:${INK};color:${CR}`,'t strip');put('kiss...',540,525,2,1,`font-size:172px;background:${RD};color:${CR}`,'t strip');
+  word('nothing.',w.nothing,540,1440,190,CR,INK,-4);cam(1.02+.06*u,0,shake(w.nothing),0)}
+else if(t<c2){bg(TE,'#0f7470');const s=t-c1,g=back(s/.35),u=s/(c2-c1);
+  // paper arm with a joint: comes in, stops above the shoulder and hovers
+  const a=back((t-w.hug)/.35),hv=Math.sin(t*9)*12,ax=380,ay=1290,hx=380+520*a,hy=1290-130*a+hv,fx=715+500*(1-g);
+  pic('star',290-500*(1-g),1180,-3,1);
+  if(t>w.hug-.02){out+=`<svg viewBox="0 0 1080 1920" style="filter:drop-shadow(8px 10px 0 rgba(10,10,30,.3))"><path d="M${ax} ${ay}Q${ax+40} ${ay-60*a} ${hx-20} ${hy-10}" fill=none stroke="#fbf6ea" stroke-width=112 stroke-linecap=round /><path d="M${ax} ${ay}Q${ax+40} ${ay-60*a} ${hx-20} ${hy-10}" fill=none stroke="${INK}" stroke-width=88 stroke-linecap=round /></svg>`;}
+  pic('fan',fx,1200,3,.94);if(t>w.hug+.1)pic('1f590',hx+42,hy+18,128,.42);
+  out+=`<svg viewBox="0 0 1080 1920"><g transform="translate(${290-500*(1-g)},${905}) rotate(-3)"><path d="M-128 -22H128V8Q120 62 66 60 18 58 10 8H-10Q-18 58 -66 60 -120 62 -128 8Z" fill="${INK}" stroke="#fff" stroke-width=7 /><path d="M-96 0L-60 40M40 0L76 40" stroke="#fff" stroke-width=9 /></g></svg>`;
+  if(t>w.without)put('do not touch',835,1330+hv*.1,-4,back((t-w.without)/.2),`color:${INK};background:${YE};border:5px dashed ${INK}`,'ty');
+  word('They hug...',c1,540,320,172,INK,CR,2);word('without',w.without,400,1360,140,CR,INK,-3);word('touching.',w.touching,540,1530,165,RD,CR,2);cam(1.02+.06*u,0,shake(w.touching),0)}
+else if(t<c3){bg(RD,'#d93a27');const s=t-c2,u=s/(c3-c2),hit=w.punch;const inn=back(s/.35),p=cl((t-hit+.16)/.16),rb=t>hit?Math.exp(-(t-hit)*7)*Math.cos((t-hit)*26)*50:0;
+  const xf=-160+385*inn-90*Math.sin(cl((t-hit+.45)/.3)*Math.PI)+155*p*p+rb*.4-(t>hit?0:0),xh=1240-420*inn+(t>hit?95*eo((t-hit)/.12)+rb:0);
+  if(t>=hit){const b=back((t-hit)/.16);let P='';for(let i=0;i<28;i++){const r=(i%2?210:390)*b*(1+.06*rn(i)),a=i*Math.PI/14;P+=`${570+r*Math.cos(a)},${1010+r*Math.sin(a)} `}out+=`<svg viewBox="0 0 1080 1920"><polygon points="${P}" fill="${YE}" stroke="${CR}" stroke-width=16 /></svg>`}
+  const slv=(x,y,d,c)=>{out+=`<svg viewBox="0 0 1080 1920" style="filter:drop-shadow(8px 12px 0 rgba(10,10,30,.3))"><path d="M${x} ${y-120}L${x-d*900} ${y-150}V${y+150}L${x} ${y+120}Z" fill="${c}" stroke="#fbf6ea" stroke-width=16 /></svg>`};
+  slv(xh+150,1010,-1,PK);pic('1f590',xh,1010,-78+(t>hit?18*Math.exp(-(t-hit)*5):0),.78);slv(xf-150,1010,1,INK);pic('1f91c',xf,1010,0,.8);
+  word("They'd rather",c2,540,310,140,CR,INK,-2);word('punch',w.punch,540,520,235,INK,YE,3);word('your hand',w.your,540,1375,140,CR,INK,-2);word('than shake it!',w.than,540,1530,120,YE,INK,2);cam(1.02+.05*u,shake(hit,34),0,0)}
+else{bg(CR,'#efe4c6');const s=t-c3,u=s/(w.end-c3);const pp=i=>back((s-i*.13)/.3);
+  out+=`<svg viewBox="0 0 1080 1920"><path d="M330 1120H750L1150 1950H-70Z" fill="${RD}" stroke="#fbf6ea" stroke-width=14 /></svg>`;
+  pic('boss',200,1240+900*(1-pp(2)),-5,.86);pic('fan2',850,1255+900*(1-pp(3)),6,.92);pic('end',535,1290+900*(1-pp(1)),0,.98);
+  [[130,820],[930,800],[250,690]].forEach(([x,y],i)=>{const f=(t*2.3+i*.37)%1;if(f<.3)out+=`<svg viewBox="0 0 1080 1920"><path transform="translate(${x},${y}) rotate(${i*30}) scale(${1.5-f*3})" d="M0 -110L18 -18 110 0 18 18 0 110 -18 18 -110 0 -18 -18Z" fill="${YE}" stroke="${INK}" stroke-width=6 /></svg>`});
+  word('Why are',c3,540,275,120,INK,CR,-2);word('celebrity',w.celebrity,540,425,150,INK,CR,1.5);word('greetings',w.greetings,540,595,150,INK,CR,-1.5);
+  word('super',w.super,540,1330,150,YE,INK,-4);word('weird?',w.weird,540,1505,200,RD,CR,3);
+  cam(1.02+.05*u+(t>w.weird?.04*back((t-w.weird)/.2):0),0,shake(w.weird,24),0)}
+W.innerHTML=out;return Promise.all([...W.querySelectorAll('img')].map(i=>i.decode().catch(()=>0)))}</script>

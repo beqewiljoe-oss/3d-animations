@@ -1,0 +1,63 @@
+{
+ "language": "English, simple international",
+ "audience": "15-25 year olds worldwide",
+ "teaches": "celebrity greetings look strange but have reasons",
+ "voice": "Charon",
+ "scene": "Paper collage documentary intro",
+ "pronounce": "",
+ "lines": [
+  {
+   "id": "kiss",
+   "text": "Celebrities kiss... nothing.",
+   "how": "deadpan, like exposing a secret; a short pause before nothing"
+  },
+  {
+   "id": "hug",
+   "text": "They hug... without touching.",
+   "how": "same deadpan, slightly more puzzled"
+  },
+  {
+   "id": "fist",
+   "text": "And they'd rather punch your hand than shake it!",
+   "how": "amused, faster"
+  },
+  {
+   "id": "why",
+   "text": "So why are celebrity greetings so super weird?",
+   "how": "big curious question, stress super weird"
+  }
+ ],
+ "captions": {
+  "size": 78,
+  "y": 1432,
+  "color": "#FFB25C"
+ },
+ "joins": [],
+ "tts_model": "gemini-3.1-flash-tts-preview",
+ "clips": [
+  {
+   "id": "kiss",
+   "line": "kiss",
+   "gap": 0.1,
+   "speed": 1.1
+  },
+  {
+   "id": "hug",
+   "line": "hug",
+   "gap": 0.18,
+   "speed": 1.1
+  },
+  {
+   "id": "fist",
+   "line": "fist",
+   "gap": 0.18,
+   "speed": 1.1
+  },
+  {
+   "id": "why",
+   "line": "why",
+   "gap": 0.18,
+   "speed": 1.1
+  }
+ ]
+}
