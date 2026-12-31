@@ -60,6 +60,10 @@ for li,L in enumerate(lines):
             if cl: star=False; cur=None
         S.append(dict(t=round(t0-.07,3),li=li,ch=L['ch'],first=L['first'] and si==0,x=sh.split(),st=[x for q in st for x in strips(q[1])],src=src if si==len(segs)-1 or (src and si>=len(segs)-2) else None))
     if p!=n: print('count',li,p,n,L['a'][:60])
+NUM=set('one two three four five six seven eight nine ten eleven twelve thirteen eighteen fourteen fifteen nineteen twenty thirty thirtieth fifty sixty seventy ninety oh hundred thousand million millions and a in number percent people b.c'.split()); WEAK=set('in do not all can so first more really back fro see much more never nothing better two his'.split())-{'nothing','never','back','his','two','better'}
+for s in S:                                                             # a number that is already on the picture is not written again
+    has=any(re.match(r'(n|y|meter|rank|bars)=',x) for q in S if q['li']==s['li'] for x in q['x'])
+    s['st']=[q for q in s['st'] if q[1].lower().strip('.,?!') not in WEAK and not (has and all(w in NUM for w in q[1].lower().replace('-',' ').replace(',','').split()))]
 for a,b in zip(S,S[1:]): a['e']=b['t']
 S[-1]['e']=total; S[0]['t']=0
 for c in range(len(CH)):
