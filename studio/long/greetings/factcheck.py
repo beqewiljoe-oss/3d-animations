@@ -1,0 +1,3 @@
+import sys,os; D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D+'/../../tools'); import gem,json
+C=json.load(open(D+'/vo/chunks.json')); t='\n'.join('\n'.join(c) for c in C)
+print(gem.ask('gemini-3.8-flash',[{'text':'This is the narration of a funny YouTube documentary. List (1) every factual claim that is wrong or stated with more certainty than the evidence allows, with a reason, (2) anything defamatory or disrespectful to a real person, religion or culture, (3) broken English. Quote the exact words. Short list, most serious first. If something is fine, do not mention it.\n\n'+t}]))

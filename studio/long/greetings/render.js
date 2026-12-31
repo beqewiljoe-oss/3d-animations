@@ -1,0 +1,6 @@
+// node render.js <out folder> <from frame> <to frame> [t,t,..]   12 pictures a second, JPEG; frames that exist are kept
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const D=__dirname,out=path.resolve(process.argv[2]);fs.mkdirSync(out,{recursive:true});
+const F=JSON.parse(fs.readFileSync(D+'/film.json')),M=JSON.parse(fs.readFileSync(D+'/art/sizes.json'));const N=Math.ceil(F.total*12);
+const list=process.argv[5]?process.argv[5].split(',').map((t,i)=>[i,+t]):Array.from({length:Math.min(N,+process.argv[4]||N)-(+process.argv[3]||0)},(_,i)=>{const f=i+(+process.argv[3]||0);return[f,f/12]});
+(async()=>{const b=await chromium.launch();const n=+process.env.W||4;let q=0;await Promise.all([...Array(Math.min(n,list.length)).keys()].map(async()=>{const p=await b.newPage({viewport:{width:1920,height:1080}});await p.goto('file://'+D+'/film.html');await p.evaluate(()=>Promise.all([document.fonts.load('40px An'),document.fonts.load('40px Ty')]));await p.evaluate(([f,m])=>load(f,m),[F,M]);
+while(q<list.length){const [i,t]=list[q++],fn=`${out}/${String(i).padStart(5,'0')}.jpg`;if(fs.existsSync(fn))continue;try{await p.evaluate(t=>draw(t),t)}catch(e){console.log('ERR',t.toFixed(2),e.message.slice(0,160));continue}await p.screenshot({path:fn+'.tmp',type:'jpeg',quality:93});fs.renameSync(fn+'.tmp',fn)}}));await b.close()})()

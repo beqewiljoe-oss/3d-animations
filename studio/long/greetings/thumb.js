@@ -1,0 +1,7 @@
+// node thumb.js : two cover pictures, 1280x720
+const {chromium}=require('playwright'),fs=require('fs');const D=__dirname;const F=JSON.parse(fs.readFileSync(D+'/film.json')),M=JSON.parse(fs.readFileSync(D+'/art/sizes.json'));
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:2/3});await p.goto('file://'+D+'/film.html');await p.evaluate(()=>Promise.all([document.fonts.load('40px An'),document.fonts.load('40px Ty')]));
+for(const v of [1,2]){await p.evaluate(async([f,m,v])=>{load(f,m);out='';k=0;T=2;B=3;const st=(w,x,y,r,f,b,c)=>div(w,x,y,r,1,`font-size:${f}px;background:${b};color:${c}`,'t strip');
+if(v==1){bg([YE,'#ffb414']);img('L.kiss',330,60,1.22,0);img('N.kiss-',900,60,1.22,0);svg(`<ellipse cx=615 cy=520 rx=105 ry=215 fill=none stroke="${RD}" stroke-width=26 transform="rotate(8 615 520)"/><path d="M1230 130Q850 40 700 260M700 260l0 -90M700 260l84 -30" fill=none stroke="${RD}" stroke-width=24 stroke-linecap=round />`);st('Why do',1545,330,-3,240,INK,CR);st('they?',1500,650,2,300,RD,CR)}
+else{bg([RD,'#d93a27']);img('G.grin',400,60,1.2,-2);img('🖐️',950,400,1.2,10);img('T.shock',1500,60,1.2,3);st('Super weird',960,905,-2,290,INK,YE)}
+W.innerHTML=out;W.style.transform='none';await Promise.all([...W.querySelectorAll('img')].map(i=>i.decode()))},[F,M,v]);await p.screenshot({path:`${D}/thumb${v}.jpg`,type:'jpeg',quality:92})}await b.close()})()
