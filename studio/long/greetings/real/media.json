@@ -2029,7 +2029,7 @@
 },
 "v_beast": {
 "w": 1440,
-"h": 810,
+"h": 776,
 "n": 72,
 "fx": 0.5,
 "fy": 0.4,
@@ -2038,7 +2038,7 @@
 },
 "v_zach": {
 "w": 1440,
-"h": 810,
+"h": 776,
 "n": 63,
 "fx": 0.5,
 "fy": 0.4,
@@ -2047,7 +2047,7 @@
 },
 "v_stiller": {
 "w": 1440,
-"h": 810,
+"h": 776,
 "n": 39,
 "fx": 0.4,
 "fy": 0.4,
@@ -2056,8 +2056,8 @@
 },
 "v_ljj": {
 "w": 1440,
-"h": 810,
-"n": 36,
+"h": 776,
+"n": 31,
 "fx": 0.4,
 "fy": 0.4,
 "credit": "Fidias / CC BY 3.0",
@@ -2065,8 +2065,8 @@
 },
 "v_nye": {
 "w": 1440,
-"h": 810,
-"n": 53,
+"h": 776,
+"n": 43,
 "fx": 0.6,
 "fy": 0.4,
 "credit": "Fidias / CC BY 3.0",
@@ -2074,8 +2074,8 @@
 },
 "v_emmy": {
 "w": 1440,
-"h": 810,
-"n": 72,
+"h": 776,
+"n": 58,
 "fx": 0.5,
 "fy": 0.45,
 "credit": "Fidias / CC BY 3.0",
@@ -2083,7 +2083,7 @@
 },
 "v_musk": {
 "w": 1440,
-"h": 810,
+"h": 776,
 "n": 96,
 "fx": 0.6,
 "fy": 0.4,
@@ -2092,7 +2092,7 @@
 },
 "v_musk2": {
 "w": 1440,
-"h": 810,
+"h": 776,
 "n": 63,
 "fx": 0.6,
 "fy": 0.4,
@@ -2100,15 +2100,15 @@
 },
 "v_group": {
 "w": 1440,
-"h": 810,
-"n": 65,
+"h": 776,
+"n": 61,
 "fx": 0.5,
 "fy": 0.45,
 "credit": "Fidias / CC BY 3.0"
 },
 "v_purple": {
 "w": 1440,
-"h": 810,
+"h": 776,
 "n": 96,
 "fx": 0.5,
 "fy": 0.45,
@@ -2922,7 +2922,7 @@
 "title": "1907 Theodore Roosevelt Lays Cornerstone of Pilgrim Monument.jpg",
 "by": "Unknown authorUnknown author",
 "lic": "Public domain",
-"tag": "Theodore_Roosevelt|August_1907",
+"tag": "Theodore_Roosevelt|in_1907",
 "small": 1
 },
 "stad1": {

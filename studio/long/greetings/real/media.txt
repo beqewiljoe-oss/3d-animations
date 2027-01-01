@@ -169,16 +169,16 @@ hongi8 | hongi#15 | .5,.35 |
 stamp68 | bruder#6 | .5,.5 | Soviet_stamp|1968
 brez67 | bruder#2 | .4,.4 |
 # clips
-v_beast | v:src/fidias480.webm@23.9+3.0 | .5,.4 | MrBeast|hugging_Fidias | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_zach | v:src/fidias480.webm@75.6+2.6 | .5,.4 | Zach_King| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_stiller | v:src/fidias480.webm@484.9+1.6 | .4,.4 | Ben_Stiller|The_Emmys | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_ljj | v:src/fidias480.webm@510.9+1.5 | .4,.4 | Lee_Jung-jae|Squid_Game | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_nye | v:src/fidias480.webm@566.4+2.2 | .6,.4 | Bill_Nye| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_emmy | v:src/fidias480.webm@556.4+3.0 | .5,.45 | Emmy_Awards_party|Los_Angeles | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_musk | v:src/fidias480.webm@1175+4.0 | .6,.4 | Elon_Musk| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_musk2 | v:src/fidias480.webm@1183.8+2.6 | .6,.4 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_group | v:src/fidias480.webm@114.5+2.7 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_purple | v:src/fidias480.webm@459.5+4.0 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_beast | v:src/fidias480.webm@23.9+3.0 | .5,.4 | MrBeast|hugging_Fidias | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_zach | v:src/fidias480.webm@75.6+2.6 | .5,.4 | Zach_King| | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_stiller | v:src/fidias480.webm@484.9+1.6 | .4,.4 | Ben_Stiller|The_Emmys | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_ljj | v:src/fidias480.webm@511.1+1.3 | .4,.4 | Lee_Jung-jae|Squid_Game | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_nye | v:src/fidias480.webm@566.85+1.75 | .6,.4 | Bill_Nye| | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_emmy | v:src/fidias480.webm@556.95+2.4 | .5,.45 | Emmy_Awards_party|Los_Angeles | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_musk | v:src/fidias480.webm@1175+4.0 | .6,.4 | Elon_Musk| | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_musk2 | v:src/fidias480.webm@1183.8+2.6 | .6,.4 | | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_group | v:src/fidias480.webm@114.75+2.5 | .5,.45 | | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
+v_purple | v:src/fidias480.webm@459.5+4.0 | .5,.45 | | crop=.045,.13,.955,1 credit=Fidias_/_CC_BY_3.0
 v_1892 | v:src/handshake1892.webm@0+3.0 | .5,.45 | Real_film|1892 | credit=Dickson_&_Heise,_1892_/_public_domain
 v_dickson | v:src/dickson.webm@0.3+2.6 | .5,.4 | Dickson_Greeting|1891 | credit=W.K.L._Dickson,_1891_/_public_domain
 # second list
@@ -248,7 +248,7 @@ bow1 | curtsy#17 | .4,.45 | |
 curtsy2 | curtsy#25 | .5,.35 | |
 mobama | curtsy#0 | .45,.4 | Michelle_Obama| |
 anne18 | curtsy#66 | .45,.35 | Princess_Anne|2018 |
-roo1 | roosevelt#2 | .6,.35 | Theodore_Roosevelt|August_1907 |
+roo1 | roosevelt#2 | .6,.35 | Theodore_Roosevelt|in_1907 |
 stad1 | stadium#66 | .5,.5 | Taylor_Swift|Wembley_Stadium,_London |
 stad2 | stadium#14 | .5,.5 | |
 stad3 | stadium#36 | .5,.55 | Wembley_Stadium|London |

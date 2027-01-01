@@ -1,12 +1,12 @@
 0: @jackman / @jackman:z=.43,.25,2,0:o=.43,.27,.05
-1: @v_musk / @keanu2:z=.5,.55,1.7:o=.5,.6,.07
+1: @v_musk / @keanu2:z=.5,.55,1.7:o=.5,.6,.07 w=NO_touching
 2: @obfist:z=.53,.3,1.7,.1 / @biden:z=.5,.65,1.8
 3: @takei1 @wed47 @mendes @hyesoo @obhigh @hongi2 seq notag / @takei2 @mendes @qberlin prints notag
 4: T.wave / T.smile 🧦 🍜
 5: T.shock ✉️ bg=@v_purple / @v_emmy
 6: T.grin 🎁 bg=@v_emmy / T.sad ❓ bg=@v_emmy / @lakob @tcwave seq notag
 7: T.think bg=@dolce / @dolce flash / 📱 T.sad laugh
-8: @v_dickson / @sunak @keanu2 notag / @kobe @qberlin notag / @qcoach:z=.28,.55,2:o=.19,.55,.07
+8: @v_dickson / @sunak @keanu2 notag w=- new / @kobe @qberlin notag / @qcoach:z=.28,.55,2:o=.19,.55,.07 new w=Not_an_arm
 9: @wang / meter=5 bg=@oscars88 / meter=0 bg=@biden / meter=10 bg=@qcoach
 10: T.smile 🚪 bg=@v_emmy / T.shock G.grin bg=@v_emmy
 11: @relief / @handkiss @fistnasa @kane @issnimoy @macron seq notag / T.think ❓ bg=@obfist / T.up bg=@obfist
@@ -53,14 +53,14 @@
 52: @ddr25 y=1979 / @ddr25 / @trabi
 53: @bhshake2:z=.45,.35,1.5 / @bhshake2
 54: @bhshake / @mural2
-55: @stamp68 / @brez67 / @lula / @mural:z=.55,.5,2.1,.1 quake
+55: @stamp68 / @brez67 / @macron / @mural:z=.55,.5,2.1,.1 quake
 56: @paps1:z=.5,.5,1.3 / @paps2:z=.55,.45,1.5 flash / @mural3
 57: @trabi / @vrubel / @mural
 58: @mural4 / @mural5 / T.think bg=@mural
 59: T.shock 🖌️ bg=@mural
 60: meter=3 bg=@macron / @charles / meter=6 bg=@calvi / meter=9 bg=@mural
 61: title
-62: @keanu10 y=2019 / @tcfan3 / @keanu1
+62: @keanu10 y=2019 / 📱 💬 bg=@keanu10 / @keanu1
 63: @keanu5 @keanu4 @keanu8 notag / @keanu6 / @keanu2 / @keanu2:z=.5,.58,2.2,0:o=.5,.6,.06
 64: @keanu2:z=.5,.58,2.6,0:o=.5,.6,.06 / @heliv
 65: @keanu11 / @keanu14
@@ -135,8 +135,8 @@
 134: @baker91 / = / @micro1
 135: @dodger3 y=1977 / @dodger2 / @dodger1
 136: @bakercard / @bakercard n=30:home-runs
-137: @dodgrun / @dodgrun2 / @burke76
-138: @burkebat / = / @burke76:z=.5,.4,1.3
+137: @dodgrun2 / = / @burke76
+138: @burkebat / = / @hfphil notag
 139: @bakercard:z=.5,.35,1.5 / K.shock ❓ bg=@dodger3
 140: @baker91 / @hfcat quake
 141: @lindor / @burke76 / @burkebat / @baker91:z=.5,.35,1.4
@@ -186,7 +186,7 @@
 185: @fheart / @fheart2 / = / 🫰 💵
 186: @fheart:z=.5,.3,2 / 🧅 🤏
 187: @bts:z=.5,.5,1.3 / @hyesoo:z=.55,.28,1.8 / @hyesoo2 / = / y=2010 bg=@hyesoo
-188: @nam1 / @nam2 / @twice / @playb
+188: @nam1 / @nam2 / @twice new / @playb
 189: 🥇 ❓ bg=@issnimoy2 / 💬 💥 💬 / 📱 / ⚖️ 📱
 190: 🏆 🤫 / @issnimoy2
 191: @trekpanel y=1967 / @nimoy60 / @spock / = / 🪐
@@ -235,7 +235,7 @@
 234: @tvfam / = / = / =
 235: 📝 bg=@tvfam / @tcfan2 / = / T.smile ➡️ G.smile
 236: 🎂 / @dogv1 / 🍦 / 🍦 L.sad
-237: G.smile bg=@paps4 / = / n=406:in-line bg=@v_purple / =
+237: G.smile bg=@paps4 / = / n=406:in-line bg=@paps4 / =
 238: @tvfam:z=.5,.35,1.4 / =
 239: @tcfan1 / = / ☝️ no bg=@tcfan1 / 👋 👋 bg=@tcfan1 / ⚖️ 💥 bg=@tcfan1
 240: @elvis / = / @v_group n=10:years

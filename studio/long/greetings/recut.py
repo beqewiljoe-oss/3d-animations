@@ -16,7 +16,11 @@ for li,L in n.items():
                 p=S[-1]; p['e']=s['e']; p['st']+=s['st']; p['src']=s['src'] or p['src']; continue
             bad=[a for a in re.findall(r'@([\w]+)',' '.join(x)) if a not in M]
             if bad: miss.update(bad)
-            else: s['x']=x
+            else:  # w=New_words changes the paper strips (w=- removes them), 'new' clears the strips of the shots before
+                w=[a[2:] for a in x if a.startswith('w=')]
+                if w: s['st']=[] if w[0]=='-' else [[(s['st'] or [[s['t']+.1]])[0][0],w[0].replace('_',' ')]]
+                if 'new' in x: s['ng']=1
+                s['x']=[a for a in x if a!='new' and not a.startswith('w=')]
         S.append(s)
 F['s']=S; json.dump(F,open(D+'film2.json','w'),ensure_ascii=False); r=sum(s['e']-s['t'] for s in S if '@' in ' '.join(s['x']) or re.search('map=|world=|doc=',' '.join(s['x'])))
 print(len(S),'shots; real pictures %.0f%% of the time; lines without a cut: %d; missing media: %s'%(100*r/F['total'],len([l for l in n if l not in C]),sorted(miss)))

@@ -36,12 +36,12 @@ function grid(e,s){let c=0;for(let j=0;j<5;j++)for(let i=0;i<9;i++){const d=(Mat
 function title(s,c){const u=T-s.t,n=c.n;bg(s.p);if(n>0&&n<11)div(n,400,540,-5,back(u/.35),`font-size:760px;color:${s.p[0]==CR?RD:CR};text-shadow:16px 16px 0 rgba(10,10,30,.28)`,'t');const wd=c.title.split(' ');let L=[],cur='';for(const w of wd){if((cur+' '+w).length>12&&cur){L.push(cur);cur=w}else cur=cur?cur+' '+w:w}L.push(cur);const cx=n>0&&n<11?1180:960,f=Math.min(...L.map(l=>fit(l,250,1150))),y0=540-(L.length-1)*f*.62;L.forEach((l,i)=>{if(u>.25+i*.16)div(l,cx+(i%2?30:-20),y0+i*f*1.24,i%2?2:-2,1.4-.4*back((u-.25-i*.16)/.2),`font-size:${f}px;background:${i%2?RD:INK};color:${CR}`,'t strip')})}
 window.load=(f,m)=>{F=f;M=m;let mp=0;f.s.forEach((s,i)=>{s.i=i;const c=f.ch[s.ch];s.p=PAL[c.c][s.li%3];if(!LN[s.li])LN[s.li]={s:[],t:s.t};LN[s.li].s.push(s);s.op={};s.it=[];for(const x of s.x){const m2=x.match(/^(n|y|meter|bars|rank)=(.*)$/);if(m2)s.op[m2[1]]=m2[2];else if(/^(gap|no|hit|fall|quake|laugh|title|grid|vs|spin)$/.test(x))s.op[x]=1;else s.it.push(x)}
     if(s.op.meter!=null){s.mp=mp;mp=+s.op.meter}if(s.op.title)mp=0});
-  LN.forEach((l,j)=>{const big=s=>s.op.bars||s.op.rank||s.op.grid||s.op.title;const mx=Math.max(...l.s.map(s=>big(s)?0:s.it.length+(s.op.n||s.op.y?1.2:0)));l.st=l.s.flatMap(s=>s.op.title||s.op.rank?[]:s.st.map(q=>({t:q[0],w:q[1],big:big(s)})));l.mode=mx>2.3?'C':j%2?'R':'L';
+  LN.forEach((l,j)=>{const big=s=>s.op.bars||s.op.rank||s.op.grid||s.op.title;const mx=Math.max(...l.s.map(s=>big(s)?0:s.it.length+(s.op.n||s.op.y?1.2:0)));l.st=l.s.flatMap(s=>s.op.title||s.op.rank?[]:s.st.map((q,i)=>({t:q[0],w:q[1],big:big(s),ng:s.ng&&!i})));l.mode=mx>2.3?'C':j%2?'R':'L';
     // strips are shown in groups of up to three
-    l.st.forEach((q,i)=>q.g=Math.floor(i/3))})};
-window.draw=t=>{T=t;B=Math.floor(t*6);k=0;out='';let s=F.s[0];for(const q of F.s)if(q.t<=t)s=q;const l=LN[s.li],c=F.ch[s.ch],u=t-s.t,pi=F.s[s.i-1];
+    {let g=0,c=0;l.st.forEach((q,i)=>{if(i&&(q.ng||c==3)){g++;c=0}c++;q.g=g})}})};
+window.clr=(l,t)=>Math.max(0,...l.s.filter(s=>s.ng&&s.t<=t).map(s=>s.t));window.draw=t=>{T=t;B=Math.floor(t*6);k=0;out='';let s=F.s[0];for(const q of F.s)if(q.t<=t)s=q;const l=LN[s.li],c=F.ch[s.ch],u=t-s.t,pi=F.s[s.i-1];
   if(s.op.title){title(s,c)}else{bg(s.p);
-  const act=l.st.filter(q=>q.t<=t&&!q.big),gr=act.length?act[act.length-1].g:-1,vis=act.filter(q=>q.g==gr),t1=l.st.find(q=>!q.big)?.t??1e9,sl=eo((t-t1+.05)/.3),dir=l.mode=='L'?1:-1;
+  const act=l.st.filter(q=>q.t<=t&&!q.big&&q.t>=clr(l,t)),gr=act.length?act[act.length-1].g:-1,vis=act.filter(q=>q.g==gr),t1=l.st.find(q=>!q.big)?.t??1e9,sl=eo((t-t1+.05)/.3),dir=l.mode=='L'?1:-1;
   const C=l.mode=='C',ox=C?960:960+dir*430*sl,n=s.it.length+(s.op.n||s.op.y?1:0),A=C?1840:(1-sl)*1500+sl*980;
   const full=s.op.bars||s.op.rank||s.op.grid||s.op.meter!=null;
   if(s.op.bars)bars(s.op.bars,s);else if(s.op.rank)rank(s.op.rank,s);else if(s.op.grid)grid(s.it[0],s);
@@ -58,7 +58,7 @@ window.draw=t=>{T=t;B=Math.floor(t*6);k=0;out='';let s=F.s[0];for(const q of F.s
     if(s.op.gap&&u>.25&&n==2){const p=eo((u-.25)/.3);svg(`<ellipse cx=${ox} cy=${C?500:450} rx=70 ry=140 fill=none stroke="${s.p[0]==RD?YE:RD}" stroke-width=15 pathLength=1 stroke-dasharray="${p} 2" transform="rotate(8 ${ox} 400)"/>`)}
     if(s.op.laugh)['HA','HA','HA!'].forEach((h,i)=>{if(u>.2+i*.12)div(h,ox-300+i*300,190+i%2*70,-8+i*8,1,`font-size:110px;background:${YE};color:${INK}`,'t strip')})}
   // words
-  const m=vis.length;if(m&&!s.op.rank&&!s.op.bars){const tot=l.st.filter(q=>q.g==gr&&!q.big);const tw=C?1500:s.op.meter!=null?620:800,tx=C?960:960-dir*(s.op.meter!=null?560:480);const fs=tot.map(q=>fit(q.w,C?120:170,tw));
+  const m=vis.length;if(m&&!s.op.rank&&!s.op.bars){const tot=l.st.filter(q=>q.g==gr&&!q.big&&q.t>=clr(l,t));const tw=C?1500:s.op.meter!=null?620:800,tx=C?960:960-dir*(s.op.meter!=null?560:480);const fs=tot.map(q=>fit(q.w,C?120:170,tw));
     if(C){let x=0;const ws=tot.map((q,i)=>(q.w.length*.44+(q.w.match(/[mw]/gi)||[]).length*.16)*fs[i]+100),sum=ws.reduce((a,b)=>a+b,0),kk=Math.min(1,1780/sum);x=960-sum*kk/2;tot.forEach((q,i)=>{if(q.t<=t)strip(q,x+ws[i]*kk/2,150+(i%2?14:-8),fs[i]*kk,i,s.p);x+=ws[i]*kk})}
     else{const hh=fs.map(f=>f*1.0+62),H=hh.reduce((a,b)=>a+b,0);let y=540-H/2;tot.forEach((q,i)=>{if(q.t<=t)strip(q,tx+(i%2?22:-14),y+hh[i]/2,fs[i],i,s.p);y+=hh[i]})}}
   if(s.src&&u>.2)div('Source: '+s.src.replace(/ \(search.*\)/,''),0,1030,0,1,`left:${40}px;transform:translate(0,1000px) rotate(-.6deg)`,'ty')}
