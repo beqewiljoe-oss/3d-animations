@@ -174,10 +174,113 @@ v_zach | v:src/fidias480.webm@75.6+2.6 | .5,.4 | Zach_King| | crop=.045,.09,.955
 v_stiller | v:src/fidias480.webm@484.9+1.6 | .4,.4 | Ben_Stiller|The_Emmys | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_ljj | v:src/fidias480.webm@510.9+1.5 | .4,.4 | Lee_Jung-jae|Squid_Game | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_nye | v:src/fidias480.webm@566.4+2.2 | .6,.4 | Bill_Nye| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_emmy | v:src/fidias480.webm@556.4+3.8 | .5,.45 | Emmy_Awards_party|Los_Angeles | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_emmy | v:src/fidias480.webm@556.4+3.0 | .5,.45 | Emmy_Awards_party|Los_Angeles | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_musk | v:src/fidias480.webm@1175+4.0 | .6,.4 | Elon_Musk| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_musk2 | v:src/fidias480.webm@1183.8+2.6 | .6,.4 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_group | v:src/fidias480.webm@114.5+5.0 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_purple | v:src/fidias480.webm@459.5+4.0 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_1892 | v:src/handshake1892.webm@0+3.0 | .5,.45 | Real_film|1892 | credit=Dickson_&_Heise,_1892_/_public_domain
 v_dickson | v:src/dickson.webm@0.3+2.6 | .5,.4 | Dickson_Greeting|1891 | credit=W.K.L._Dickson,_1891_/_public_domain
+# second list
+mural | berlin#2 | .5,.45 | Dmitri_Vrubel's_mural|Berlin_Wall,_1990
+mural2 | berlin#28 | .55,.5 |
+mural3 | berlin#31 | .5,.4 |
+mural4 | berlin#50 | .4,.45 |
+vrubel | berlin#3 | .5,.5 | Dmitri_Vrubel|repainting_the_kiss
+mural5 | berlin#39 | .4,.4 |
+bhshake | berlin#60 | .5,.4 | Brezhnev_&_Honecker|1971
+bhshake2 | berlin#68 | .55,.4 | Leonid_Brezhnev_&_Erich_Honecker|1971
+bhcol | berlin#78 | .5,.4 | Honecker_&_Brezhnev|
+bhstamp | berlin#77 | .5,.5 | East_German_stamp|1972
+ddr25 | berlin#73 | .5,.5 |
+trabi | berlin#44 | .5,.45 |
+leb1 | lebron2#23 | .55,.4 | LeBron_James|All-Star_practice,_2022
+leb2 | lebron2#61 | .5,.4 | LeBron_James_&_J.R._Smith|Cleveland,_2018
+leb3 | lebron2#60 | .5,.3 | LeBron_James|Cleveland_Cavaliers
+leb4 | lebron2#51 | .5,.35 |
+leb5 | lebron2#66 | .5,.35 | LeBron_James|Los_Angeles_Lakers
+leb6 | lebron2#18 | .5,.5 |
+leb7 | lebron2#0 | .5,.3 | Carmelo_Anthony_&_LeBron_James|2022
+leb8 | lebron2#65 | .5,.4 |
+leb9 | lebron2#17 | .5,.5 |
+chimps1 | chimp#12 | .5,.4 |
+chimps2 | chimp#13 | .5,.4 |
+chimps3 | chimp#17 | .5,.45 |
+chimps4 | chimp#31 | .5,.4 |
+chimps5 | chimp#36 | .5,.35 |
+chimps6 | chimp#42 | .5,.5 |
+chimpface | chimp#16 | .5,.45 |
+chimpkid | chimp#20 | .5,.4 |
+tvfam | oldtv#18 | .5,.4 | American_family|watching_TV,_1958
+tvset | oldtv#10 | .5,.45 |
+tvstudio | oldtv#1 | .5,.45 |
+tvnow | oldtv#14 | .5,.4 |
+burke76 | burke#0 | .5,.45 | Glenn_Burke|Los_Angeles_Dodgers,_1976
+burkebat | burke#1 | .5,.4 | Glenn_Burke|
+dodger1 | burke#2 | .5,.5 | Dodger_Stadium|Los_Angeles
+dodger2 | burke#12 | .5,.5 |
+dodger3 | burke#24 | .5,.5 |
+dodgrun | burke#33 | .5,.5 |
+dodgrun2 | burke#34 | .5,.4 |
+kohen | blessing#51 | .5,.4 | The_priestly_blessing|hands_form_the_letter_Shin
+kohen2 | blessing#26 | .5,.5 |
+kohen3 | blessing#21 | .5,.5 |
+kohen4 | blessing#14 | .5,.35 |
+kohmos | blessing#56 | .5,.5 |
+syna | blessing#15 | .5,.5 |
+el_ears | v:src/elephant5.webm@14.5+4.5 | .5,.45 | | crop=.28,.17,.83,.72 credit=Kent_Wang_/_CC_BY-SA_2.0
+el_rumble | v:src/elephant2.webm@0.2+4 | .5,.45 | | crop=.38,.18,.98,.78 credit=Kent_Wang_/_CC_BY-SA_2.0
+el_herd | v:src/elephant18.webm@8.5+5 | .5,.45 | | credit=Bernard_Dupont_/_CC_BY-SA_2.0
+el_water | v:src/elephant5.webm@2.3+4.2 | .5,.45 | | crop=.2,.25,.8,.85 credit=Kent_Wang_/_CC_BY-SA_2.0
+el_zoo | v:src/elephant25.webm@12+5 | .5,.45 | | crop=.15,.2,.75,.8 credit=Frank_Vincentz_/_CC_BY-SA_3.0
+el_touch | v:src/elephant25.webm@41+5 | .5,.45 | | crop=.27,.25,.72,.7 credit=Frank_Vincentz_/_CC_BY-SA_3.0
+el_walk | v:src/elephant1.webm@27+5 | .5,.5 | | crop=.1,.24,.86,1 credit=Paul_Keller_/_CC_BY_2.0
+crash1 | crash#39 | .5,.4 |
+crash2 | crash#47 | .5,.5 |
+crash3 | crash#44 | .5,.5 |
+# third list
+nam1 | kpop#9 | .5,.35 | Nam_Woohyun|Infinite,_Tokyo_2015 |
+nam2 | kpop#8 | .5,.35 | |
+twice | kpop#22 | .5,.4 | Mina_(Twice)|2015 |
+playb | kpop#21 | .5,.35 | |
+curtsy1 | curtsy#15 | .35,.35 | Elizabeth_II|State_visit_to_Norway,_1969 |
+bow1 | curtsy#17 | .4,.45 | |
+curtsy2 | curtsy#25 | .5,.35 | |
+mobama | curtsy#0 | .45,.4 | Michelle_Obama| |
+anne18 | curtsy#66 | .45,.35 | Princess_Anne|2018 |
+roo1 | roosevelt#2 | .6,.35 | Theodore_Roosevelt|August_1907 |
+stad1 | stadium#66 | .5,.5 | Taylor_Swift|Wembley_Stadium,_London |
+stad2 | stadium#14 | .5,.5 | |
+stad3 | stadium#36 | .5,.55 | Wembley_Stadium|London |
+bts | stadium#0 | .5,.5 | BTS|Wembley_Stadium |
+smell | sniff#23 | .5,.45 | |
+nose1 | sniff#26 | .5,.4 | |
+elvis | hands#69 | .35,.3 | Elvis_Presley|Minneapolis,_1956 |
+rock | hands#75 | .5,.45 | |
+paper | hands#74 | .5,.45 | |
+sciss | hands#76 | .5,.45 | |
+wash1 | hands#57 | .5,.5 | |
+petri1 | germs#42 | .55,.5 | |
+petri2 | germs#41 | .5,.45 | |
+glove1 | germs#50 | .5,.45 | |
+lab1 | germs#44 | .5,.55 | |
+ecoli | germs#9 | .5,.45 | |
+chimpv | v:src/chimp5.webm@1.6+5 | .5,.45 | | crop=.2,.0,.95,.75 credit=NaIzletuSi_/_CC_BY_3.0
+chimpt | v:src/chimp8.webm@8+5 | .45,.5 | | crop=.05,.15,.8,.9 credit=Diagnosis:Wanderlust_/_CC_BY_3.0
+potala | tibet#43 | .5,.45 | Potala_Palace|Lhasa,_Tibet |
+potala2 | tibet#14 | .5,.5 | |
+tongue | objects#5 | .5,.35 | Brian_David_Gilbert|not_in_Tibet |
+micro1 | objects#7 | .5,.5 | |
+mammoth | objects#50 | .5,.45 | |
+mammoth2 | objects#56 | .5,.45 | |
+mri1 | brain#18 | .5,.45 | |
+mri2 | brain#10 | .5,.45 | |
+dogv1 | v:src/sniff19.webm@0+3.5 | .55,.45 | | credit=Liannadavis_/_CC_BY-SA_4.0
+dogv2 | v:src/sniff18.webm@5.2+3 | .6,.5 | | credit=guuseeg32_/_CC_BY_3.0
+washv | v:src/hands12.webm@2.5+5 | .4,.45 | | credit=Wikimedia_Commons_/_CC_BY-SA_2.0
+raz | france#0 | .5,.45 | Pointe_du_Raz|Finistère |
+cafe1 | france#78 | .5,.5 | Paris| |
+cafe2 | france#75 | .5,.5 | |
+coffee | france#49 | .5,.5 | |
+marilyn1 | glam50#59 | .5,.3 | Marilyn_Monroe|Hollywood,_1950s |
+marilyn2 | glam50#45 | .4,.4 | |

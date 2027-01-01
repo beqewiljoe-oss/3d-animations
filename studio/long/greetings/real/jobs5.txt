@@ -1,0 +1,6 @@
+glam50 | c:Marilyn Monroe in 1953 | c:Marilyn Monroe in 1954
+gloves | c:White gloves | c:Human noses | c:Noses (human)
+corsica | c:Bonifacio | c:Corsica
+extra | c:Lipstick | c:Medieval swords | c:Helicopters in flight | c:Videos of helicopters
+nz | c:Milford Sound | c:Grand Canyon | c:Lascaux
+royal2 | c:Videos of Elizabeth II | c:Old College, Aberystwyth

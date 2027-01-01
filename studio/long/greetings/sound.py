@@ -1,7 +1,7 @@
 """voice + own music + effects -> audio.wav (-14 LUFS)"""
 import os,json,re,subprocess,numpy as np,soundfile as sf
 from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
-D=os.path.dirname(os.path.abspath(__file__)); SR=48000; F=json.load(open(D+'/film.json')); N=int(F['total']*SR); rng=np.random.default_rng(3)
+D=os.path.dirname(os.path.abspath(__file__)); SR=48000; F=json.load(open(D+'/film2.json')); N=int(F['total']*SR); rng=np.random.default_rng(3)
 v,_=sf.read(D+'/voice.wav'); v=resample_poly(v,2,1)[:N]; v=np.pad(v,(0,N-len(v))); v=sosfilt(butter(2,75,'hp',fs=SR,output='sos'),v)
 fx=np.zeros((N+SR*4,2),np.float32); mu=np.zeros((N+SR*8,2),np.float32); X={}
 def load(n):
@@ -19,7 +19,16 @@ for s in F['s']:
     for i,(a,w) in enumerate(s['st']): ply('tap',a,-19,(-.2,.2,0)[i%3],1+.05*rng.random()); ply('thud',a+.02,-21)
     if 'title' in s['x']: ply('whoosh',t,-13); ply('boom',t+.05,-13); ply('pop',t+.3,-17)
     elif prev is not None and s['li']!=prev and t-last>2.2: ply('whoosh_soft',t-.05,-21,rng.uniform(-.4,.4)); last=t
-    n=len([x for x in s['x'] if not re.match(r'^[a-z]+(=|$)',x)])
+    real='@' in re.sub(r'bg=@\S+','',o) or re.search('map=|world=|doc=',o); ph=len(re.findall(r'(?:^| )@',o))
+    if real and 'title' not in s['x']:
+        if ph==1 and not 'rank=' in o: ply('tock',t+.01,-25,rng.uniform(-.3,.3),1.05+.1*rng.random()); ply('whoosh_soft',t-.04,-30,rng.uniform(-.5,.5)) if s['li']==prev else 0
+        elif 'seq' in s['x']: [ply('tock',t+min(.5,max(.16,d/ph))*i,-21) for i in range(ph) if min(.5,max(.16,d/ph))*i<d-.05]
+        elif ph>1: [ply('whoosh_soft',t+(.1+i*min(.3,d/ph*.55) if ph>2 else .1*i),-25,-.5+i/ph) for i in range(ph)]
+        if re.search(r':o=',o): ply('marker',t+.4,-20)
+        if 'flash' in s['x']: ply('tock',t,-13); ply('whoosh_up',t,-27)
+        if 'map=' in o or 'world=' in o: ply('whoosh_soft',t,-21); ply('pop',t+.5,-20)
+        if 'doc=' in o: ply('whoosh',t,-22); ply('thud',t+.22,-22)
+    n=0 if real else len([x for x in s['x'] if not re.match(r'^[a-z]+(=|$)',x)])
     for i in range(min(n,5)): ply('pop',t+.03+.09*i,-25,rng.uniform(-.5,.5),.92+.09*i+.1*rng.random())
     if 'quake' in s['x']: ply('boom',t,-10); ply('thud',t,-12)
     if 'hit' in s['x']: ply('whoosh_up',t-.12,-19); ply('thud',t+.2,-11); ply('boom',t+.2,-18)

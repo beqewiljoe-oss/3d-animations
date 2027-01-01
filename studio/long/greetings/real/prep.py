@@ -5,7 +5,9 @@ from PIL import Image,ImageFilter,ImageOps
 Image.MAX_IMAGE_PIXELS=None
 D=os.path.dirname(os.path.abspath(__file__))+'/'; UA={'User-Agent':'free-media-finder/1.0 (educational video)'}; [os.makedirs(D+x,exist_ok=True) for x in('img','clip','src/o')]
 G={}; M={}; miss=[]
-def grp(g): return G.setdefault(g,json.load(open(f'{D}cand/{g}.json')))
+def grp(g):  # full search list, or the saved rows of cand.json in a new session
+    if g not in G: G[g]=json.load(open(f'{D}cand/{g}.json')) if os.path.exists(f'{D}cand/{g}.json') else {int(k):v for k,v in json.load(open(D+'cand.json'))[g].items()}
+    return G[g]
 def fetch(x):
     f=D+'src/o/'+hashlib.md5(x['url'].encode()).hexdigest()
     if os.path.exists(f): return f
@@ -26,7 +28,7 @@ def cred(x):
 for l in open(D+'media.txt'):
     l=l.strip()
     if not l or l[0]=='#': continue
-    a=[x.strip() for x in re.split(r' \|(?: |$)',l)]+['']*3; i,ref,foc,tag,op=a[:5]; fx,fy=map(float,(foc or '.5,.4').split(',')); o=dict(q.split('=',1) if '=' in q else (q,1) for q in op.split())
+    a=[x.strip() for x in re.split(r' \|(?= |$)',l)]+['']*3; i,ref,foc,tag,op=a[:5]; fx,fy=map(float,(foc or '.5,.4').split(',')); o=dict(q.split('=',1) if '=' in q else (q,1) for q in op.split())
     if ref.startswith('v:'):
         m=re.match(r'v:(\S+)@([\d.]+)\+([\d.]+)(?:x([\d.]+))?$',ref); p=f'{D}clip/{i}'; st=m[0]+op
         if not(os.path.exists(p+'/ok') and open(p+'/ok').read()==st):

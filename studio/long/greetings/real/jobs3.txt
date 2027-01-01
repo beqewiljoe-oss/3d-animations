@@ -1,16 +1,14 @@
-kpop | c:Nam Woo-hyun | c:Nam Woo-hyun in 2013 | c:Nam Woo-hyun in 2015 | c:Nam Woo-hyun in 2014 | t:Playback (South Korea) member with finger heart in 2015.jpg;Twice mina with finger heart in 2015.jpg | c:Kim Hye-soo | c:Heart hand gesture
-glam50 | c:Marilyn Monroe in 1953 | c:Marilyn Monroe in 1954 | c:Marilyn Monroe | c:Audrey Hepburn | c:Hollywood in the 1950s
-france | c:Pointe du Raz | c:Calvi | c:Bonifacio | c:Cafés in Paris | c:Eiffel Tower in 2018
-fans | c:Autograph signings | c:Fans (people) | c:Selfies with celebrities | c:Celebrity selfies | c:Autographing
-tibet | c:Langdarma | c:Potala Palace | c:Tongue protrusion | c:People sticking out tongues | c:Monks of Tibet
-nz | c:Hongi in art | c:Aoraki / Mount Cook | c:Milford Sound | c:Videos of New Zealand
-aber | c:Old College, Aberystwyth | c:Aberystwyth University | c:University of Alabama | c:Weizmann Institute of Science
-roosevelt | c:Theodore Roosevelt in 1907 | c:White House in the 1900s | c:Videos of Theodore Roosevelt | c:Theodore Roosevelt in motion pictures
-sniff | c:Videos of dogs | c:Human noses | c:Smelling | c:Sniffing
-makeup | c:Application of make-up | c:Lipstick | c:Videos of cosmetics | c:People putting on makeup | c:Powder puffs
-royal2 | c:Videos of Elizabeth II | c:Elizabeth II shaking hands | c:Balcony of Buckingham Palace | c:Trooping the Colour | c:Royal tour of Australia, 1954
-hands | c:Videos of hand washing | c:Hand washing | c:Rock-paper-scissors | c:White gloves | c:Mannequin hands | c:Videos of hands
-party | c:Champagne towers | c:Vanity Fair Oscar Party | c:Academy Awards parties | c:Videos of parties | c:Met Gala | c:Emmy Awards
-paps | c:Paparazzi | c:Press photographers | c:Videos of red carpets | c:Cannes Film Festival red carpet | c:Camera flashes
-brain | c:Functional magnetic resonance imaging | c:Videos of magnetic resonance imaging | c:Magnetic resonance imaging scanners | c:Videos of brain
-objects | c:Microwave ovens | c:Mammuthus primigenius | c:Cave paintings of hands | c:Invisible dog leash | c:Videos of helicopters | c:Go-around | c:Grand Canyon from air | c:Name tags | c:Seat belts
+kpop | c:Nam Woo-hyun in 2015 | c:Nam Woo-hyun | t:Playback (South Korea) member with finger heart in 2015.jpg;Twice mina with finger heart in 2015.jpg
+hands | c:Videos of hand washing | c:Hand washing | t:Rock paper scissors.jpg;Rock-paper-scissors (scissors).png;Rock-paper-scissors (rock).png;Rock-paper-scissors (paper).png;Lipstick Kisses II (6648957265).jpg;Helicopter of the FBI Hostage Rescue Team hovering closely above a mountain.webm;F-35 hovering.webm;Elvis signs autographs in Minneapolis 1956.jpg;Emma Watson serge.jpg;Selfie at the football stadium.jpg
+roosevelt | c:Videos of Theodore Roosevelt | c:Theodore Roosevelt in 1907
+sniff | c:Videos of dogs | c:Smelling
+tibet | c:Potala Palace | c:Tongue protrusion
+brain | c:Magnetic resonance imaging scanners | c:Functional magnetic resonance imaging
+objects | c:Microwave ovens | c:Mammuthus primigenius | c:Cave paintings of hands | c:Name tags | c:Go-around
+france | c:Pointe du Raz | c:Calvi | c:Cafés in Paris
+aber | c:Old College, Aberystwyth | c:University of Alabama
+royal2 | c:Videos of Elizabeth II | c:Balcony of Buckingham Palace
+nz | c:Milford Sound | c:Videos of New Zealand
+glam50 | c:Marilyn Monroe in 1953 | c:Marilyn Monroe in 1954
+paps | c:Videos of red carpets | c:Camera flashes
+party | c:Champagne towers | c:Videos of parties
