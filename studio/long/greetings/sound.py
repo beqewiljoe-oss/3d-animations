@@ -1,4 +1,4 @@
-"""voice + own music + effects -> audio.wav (-14 LUFS)"""
+"""voice + music (music.py) + effects -> audio.wav (-14 LUFS)"""
 import os,json,re,subprocess,numpy as np,soundfile as sf
 from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
 D=os.path.dirname(os.path.abspath(__file__)); SR=48000; F=json.load(open(D+'/film2.json')); N=int(F['total']*SR); rng=np.random.default_rng(3)
@@ -47,35 +47,19 @@ for s in F['s']:
     if '📸' in o or '📷' in o: r('shutter',t+.08,-13)
     if 'rank=' in o: r('shove',t,-15); r('soft',t+.05,-14); r('bell',t+.35,-21)
     prev=s['li']
-# music: plucked bass, soft keys, brushes; every chapter has its own key, speed and chords
-def pl(f,d,b,seed=0):
-    n=int(SR/f); r=np.random.default_rng(seed); buf=r.uniform(-1,1,n); buf=np.convolve(np.r_[buf,buf],np.ones(b)/b,'same')[:n]; L=int(d*SR); out=np.zeros(L); k=0
-    while k<L: m=min(n,L-k); out[k:k+m]=buf[:m]; buf=.4985*(buf+np.roll(buf,1)); k+=n
-    out*=np.exp(-np.arange(L)/SR*2.2/d); out[-400:]*=np.linspace(1,0,400); return out/ (np.abs(out).max()+1e-9)
-def key(f,d): t=np.arange(int(d*SR))/SR; o=np.sin(2*np.pi*f*t+1.1*np.exp(-t*7)*np.sin(2*np.pi*f*2*t))+.25*np.sin(2*np.pi*f*2*t)*np.exp(-t*3); o*=np.exp(-t*3.2/d)*np.minimum(1,t/.006); o[-600:]*=np.linspace(1,0,600); return o
-cache={}
-def get(k,*a):
-    q=(k.__name__,)+a
-    if q not in cache: cache[q]=k(*a)
-    return cache[q]
-def put(a,t,g,p=0):
-    i=int(t*SR); e=min(len(mu),i+len(a)); a=a[:e-i]*g; mu[i:e,0]+=a*(1-max(0,p)); mu[i:e,1]+=a*(1+min(0,p))
-hz=lambda m:440*2**((m-69)/12); br=sosfilt(butter(2,[3500,9500],'bp',fs=SR,output='sos'),rng.normal(0,1,int(.13*SR)))*np.exp(-np.arange(int(.13*SR))/SR*38)
-PR=[[(0,'M'),(9,'m'),(2,'m'),(7,'7')],[(0,'m'),(8,'M'),(3,'M'),(10,'M')],[(0,'M'),(4,'m'),(5,'M'),(7,'7')],[(0,'m'),(5,'m'),(7,'7'),(0,'m')]]; Q={'M':(0,4,7,11),'m':(0,3,7,10),'7':(0,4,7,10)}
-ends=[c['t'] for c in F['ch'][1:]]+[F['total']-.6]
+# music: real tracks (music.py), one per chapter, looped with a soft join, each brought to the same loudness, a little room left for the voice
+import music
+hp=butter(2,90,'hp',fs=SR,output='sos'); mid=butter(1,[1200,4200],'bp',fs=SR,output='sos')
+ends=[c['t'] for c in F['ch'][1:]]+[F['total']-.3]; X1=int(1.5*SR)
 for ci,c in enumerate(F['ch']):
-    a,b=(0 if ci==0 else c['t']+.35),ends[ci]; bpm=[104,112,96,88,108,118,114,92,100,90,116,106,110][ci%13]; root=[48,50,45,46,48,52,50,43,45,48,50,53,48][ci%13]; P=PR[[0,2,0,1,3,2,0,2,1,0,1,2,0][ci%13]]; be=60/bpm; bar=0; t=a; r=np.random.default_rng(ci); mel=root+24
-    while t+be*4<b+.2:
-        d,q=P[bar%4]; rt=root+d; rt-=12 if rt>root+7 else 0; ch=[rt+12+x for x in Q[q]]; full=bar%8<6
-        for bt,m in ((0,rt-12),(1.67,rt-5),(2,rt-12),(3,rt-12+Q[q][1])): put(get(pl,round(hz(m),2),.9,7),t+bt*be,.30)
-        for bt in (1,3) if bar%2 else (1,2.67): [put(get(key,round(hz(m),2),.55),t+bt*be+.004*i,.055,(-.35,.2,.35,-.1)[i]) for i,m in enumerate(ch)]
-        for bt in (0,1,1.67,2,3,3.67): put(br,t+bt*be,.035 if bt%1==0 else .02,.25)
-        if full and bar>=4:
-            for bt in (0,.67,1,2,2.67,3):
-                if r.random()<.33: mel=min(max(mel+int(r.choice([-3,-2,2,3,5,-5])),root+22),root+38); sc=min((x+12*o for o in (1,2) for x in ch),key=lambda z:abs(z-mel)); put(get(key,round(hz(sc),2),.8),t+bt*be,.05,r.uniform(-.5,.5))
-        t+=be*4; bar+=1
+    nm,st=music.T[c['n']]; a,b=(0 if ci==0 else c['t']+.1),ends[ci]-.1; n=int((b-a)*SR)
+    q=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(st),'-i',f'{D}/music/{nm}.mp3','-ac','2','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2).copy()
+    loud=np.abs(q).max(1)>.01; q=q[np.argmax(loud):len(q)-np.argmax(loud[::-1])]; w=np.linspace(0,1,X1)[:,None]
+    while len(q)<n+SR: q=np.concatenate([q[:-X1],q[-X1:]*(1-w)+q[:X1]*w,q[X1:]])
+    q=q[:n]; q=sosfilt(hp,q,axis=0)-.35*sosfilt(mid,q,axis=0); q=q/np.sqrt(np.mean(q**2)); k=int(.05*SR); q[:k]*=np.linspace(0,1,k)[:,None]; k=int((.5 if ci<len(ends)-1 else 3)*SR); q[-k:]*=np.linspace(1,0,k)[:,None]**1.5
+    i=int(a*SR); mu[i:i+n]+=q*.1
 fx=fx[:N]; mu=mu[:N]; f=int(1.5*SR); mu[-f:]*=np.linspace(1,0,f)[:,None]
-env=np.sqrt(np.maximum(1e-12,fftconvolve(v*v,np.ones(SR//4)/(SR//4),'same'))); duck=1-.45*np.clip(env/.06,0,1); mu*=duck[:,None]
+env=np.sqrt(np.maximum(1e-12,fftconvolve(v*v,np.ones(SR//4)/(SR//4),'same'))); duck=1-.5*np.clip(fftconvolve(env,np.ones(SR//3)/(SR//3),'same')/.05,0,1); mu*=duck[:,None]
 rm=lambda x:20*np.log10(np.sqrt(np.mean(x**2))+1e-9); vr=rm(v[np.abs(v)>.01]); mu*=10**((vr-19-rm(mu))/20); fx*=10**(1/20)
 m=np.repeat(v[:,None],2,1)*1.+mu+fx; pk=np.abs(m).max(); m=m/pk*.9; sf.write('/tmp/mix_long.wav',m.astype(np.float32),SR,subtype='FLOAT')
 j=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/mix_long.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; j=json.loads(j[j.rindex('{'):])

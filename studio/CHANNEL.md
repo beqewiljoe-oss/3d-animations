@@ -25,5 +25,6 @@
 - Name people only when the photo's own title or category names them. Every picture has its author on screen and in the pinned comment.
 - YouTube moments: the owner sends the clip; it is used short, without its sound, under our own explanation, with its source on screen. Selectively, not everywhere.
 - **Few zooms (owner's rule):** pictures stand still or glide a few pixels sideways. No zoom-in, no zoom punch on a cut, no pumping words. A closer crop is a straight cut, and only with a yellow circle on the detail (about 10 in a 22 minute film). Maps keep one size and one place.
+- Music in long films: real tracks by Kevin MacLeod (`music.py`, CC BY 4.0), one per chapter, quieter under the voice. His credit lines must be in the description.
 - Sound effects: real recordings in `sfx/real/` (all CC0, list in its `SOURCES.md`). Camera click = photos, paper = prints and words, few whooshes. Gumroad packs need the owner to download them (human check and an email at the checkout); read the licence, and do not commit packs that forbid sharing: this repo is public.
 - YouTube files cannot be downloaded from the cloud session.

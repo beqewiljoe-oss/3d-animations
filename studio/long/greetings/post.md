@@ -49,12 +49,20 @@ Elephants: Eleuteri et al. 2024, Communications Biology
 Chimpanzees: van Leeuwen et al. 2012 and 2023
 Parasocial: Horton & Wohl 1956, Psychiatry
 Handshake and the brain: Dolcos et al. 2012, Journal of Cognitive Neuroscience
+Music by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+Tracks: "Sneaky Snitch", "George Street Shuffle", "Bossa Antigua", "Marty Gots a Plan", "Lobby Time", "Hidden Agenda", "Funkorama", "Sheep May Safely Graze - BWV 208", "Covert Affair", "Tiki Bar Mixer", "Airport Lounge", "Monkeys Spinning Monkeys", "Carefree"
+
 Photo and clip credits: on screen with each picture, full list in the pinned comment. The paper characters are ours.
 
 #celebrities #greetings #history
 
 ## Pinned comment
 Paste all of `credits-comment.txt`. The free licences ask for the author's name, so do not skip it. `credits.txt` has the exact file names.
+
+## Music
+The four music lines in the description must stay: the licence allows the music (also in a video that earns money) only with this credit.
 
 ## Upload settings
 - Category: Education. Not made for kids. Language: English. Upload `captions.srt` as English subtitles.
