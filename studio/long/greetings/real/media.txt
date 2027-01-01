@@ -177,7 +177,7 @@ v_nye | v:src/fidias480.webm@566.4+2.2 | .6,.4 | Bill_Nye| | crop=.045,.09,.955,
 v_emmy | v:src/fidias480.webm@556.4+3.0 | .5,.45 | Emmy_Awards_party|Los_Angeles | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_musk | v:src/fidias480.webm@1175+4.0 | .6,.4 | Elon_Musk| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_musk2 | v:src/fidias480.webm@1183.8+2.6 | .6,.4 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
-v_group | v:src/fidias480.webm@114.5+5.0 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_group | v:src/fidias480.webm@114.5+2.7 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_purple | v:src/fidias480.webm@459.5+4.0 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
 v_1892 | v:src/handshake1892.webm@0+3.0 | .5,.45 | Real_film|1892 | credit=Dickson_&_Heise,_1892_/_public_domain
 v_dickson | v:src/dickson.webm@0.3+2.6 | .5,.4 | Dickson_Greeting|1891 | credit=W.K.L._Dickson,_1891_/_public_domain
@@ -284,3 +284,17 @@ cafe2 | france#75 | .5,.5 | |
 coffee | france#49 | .5,.5 | |
 marilyn1 | glam50#59 | .5,.3 | Marilyn_Monroe|Hollywood,_1950s |
 marilyn2 | glam50#45 | .4,.4 | |
+wglove | gloves#30 | .5,.45 | |
+nosec | gloves#53 | .55,.5 | |
+calvi | corsica#4 | .5,.5 | Corsica|France |
+lipk | extra#9 | .5,.5 | |
+swords | extra#76 | .5,.5 | |
+nz2 | nz#2 | .5,.45 | |
+nzv | nz#1 | .5,.45 | Aotearoa_New_Zealand|Milford_Sound |
+canyon | nz#94 | .5,.45 | |
+cave1 | nz#115 | .5,.5 | Lascaux|France |
+aber1 | curtsy#37 | .5,.45 | Aberystwyth|archive_photo |
+heliv | v:src/extra148.webm@3+3 | .5,.45 | | credit=Jesus_Rodriguez_/_CC_BY_2.0
+goaround | v:src/extra143.webm@86.4+1.2 | .5,.42 | | credit=Vienna_Plane_Spotting_/_CC_BY_3.0
+bama | last#64 | .5,.4 | University_of_Alabama|USA |
+salad | last#13 | .5,.45 | |

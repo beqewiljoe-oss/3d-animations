@@ -3,16 +3,16 @@
 2: @obfist:z=.53,.3,1.7,.1 / @biden:z=.5,.65,1.8
 3: @takei1 @wed47 @mendes @hyesoo @obhigh @hongi2 seq notag / @takei2 @mendes @qberlin prints notag
 4: T.wave / T.smile 🧦 🍜
-5: T.shock ✉️ bg=@oscars88 / @v_emmy
-6: T.grin 🎁 bg=@oscars88 / T.sad ❓ bg=@oscars88 / @tcwave
+5: T.shock ✉️ bg=@v_purple / @v_emmy
+6: T.grin 🎁 bg=@v_emmy / T.sad ❓ bg=@v_emmy / @lakob @tcwave seq notag
 7: T.think bg=@dolce / @dolce flash / 📱 T.sad laugh
 8: @v_dickson / @sunak @keanu2 notag / @kobe @qberlin notag / @qcoach:z=.28,.55,2:o=.19,.55,.07
 9: @wang / meter=5 bg=@oscars88 / meter=0 bg=@biden / meter=10 bg=@qcoach
 10: T.smile 🚪 bg=@v_emmy / T.shock G.grin bg=@v_emmy
-11: @relief / @handkiss @fistnasa @kane @issnimoy @macron seq notag / T.think ❓ / T.up
+11: @relief / @handkiss @fistnasa @kane @issnimoy @macron seq notag / T.think ❓ bg=@obfist / T.up bg=@obfist
 12: title
 13: @erw / @sunak / @charles:z=.42,.35,1.9,.05 / @jackman:z=.43,.28,1.9,.05 / @sunak:z=.44,.35,2.2,0:o=.45,.33,.05
-14: @macron / @coffee / 🥗 T.sad
+14: @macron / @coffee / @salad laugh
 15: @handkiss
 16: @klum / @lucille / @gyll / T.shock 💼
 17: @marilyn1 / @marilyn2 y=1950s
@@ -28,7 +28,7 @@
 27: @paps4
 28: @cannes / @beatrix / @tcwave2
 29: @dolce / @esc62 / @v_purple / @sethg
-30: 🧠 no / @oscars90 / @nametag
+30: 🧠 no bg=@oscars90 / @oscars90 / 🏷️ T.smile
 31: T.think bg=@erw / @sunak:z=.43,.35,1.5 / @sunak:z=.44,.35,2.4,0:o=.45,.33,.05
 32: @goaround / @charles:z=.42,.35,2,.05 / @bushkiss
 33: B.point T.shock bg=@erw
@@ -48,7 +48,7 @@
 47: @cafe2 / map=fr / @charles:z=.45,.35,1.8
 48: map=left / map=left / map=right
 49: map=clash / @obamawk:z=.5,.28,1.8 / map=clash
-50: @bushkiss / @crashv quake
+50: @bushkiss / @crash2 quake
 51: @mural2 / map=fr no / world=13.4,52.5,Berlin
 52: @ddr25 y=1979 / @ddr25 / @trabi
 53: @bhshake2:z=.45,.35,1.5 / @bhshake2
@@ -71,13 +71,13 @@
 70: 💬 💬 💬 bg=@keanu1 / @keanu12 / N.point 📱
 71: @keanu2:z=.5,.6,2 / world=127.8,36.5,South_Korea / @keanu2:z=.5,.58,2.4:o=.5,.6,.06
 72: @keanu6 / @keanu8
-73: T.point 💪 / T.point 🖐️ / 🖐️ no / T.grin
-74: n=4:seconds / T.sad 💪 quake / n=10:seconds / @dogv1
+73: @keanu2:z=.5,.58,2.4,0 / T.point 🖐️ bg=@keanu2 / 🖐️ no bg=@keanu2 / T.grin bg=@keanu2
+74: n=4:seconds / T.sad 💪 quake bg=@keanu2 / n=10:seconds / @dogv1
 75: ⚖️ bg=@keanu2 / @keanu2 / 📱 / T.shock 💦
 76: @keanu6:z=.45,.3,1.4 / = / T.shock bg=@keanu8 / T.shock 👽 bg=@keanu8
-77: B.point
-78: T.point 🖐️ / T.think ❓
-79: T.sad 👽
+77: B.point bg=@keanu2
+78: T.point 🖐️ bg=@keanu2 / T.think ❓ bg=@keanu2
+79: T.sad 👽 bg=@keanu2
 80: meter=5 bg=@keanu2 / @keanu2:z=.5,.5,1.3 / @keanu14 / @keanu15
 81: title
 82: T.shock bg=@merkel / @merkel
@@ -141,7 +141,7 @@
 140: @baker91 / @hfcat quake
 141: @lindor / @burke76 / @burkebat / @baker91:z=.5,.35,1.4
 142: 🎩 / 📜 T.smile
-143: 💬 💬 / @lowfive / = / 📅 ⏳
+143: 💬 💬 bg=@hfvolley / 👇 🖐️ bg=@hfvolley / = / 📅 ⏳ bg=@hfvolley
 144: @burke76 / = / @lindor:z=.5,.2,1.5
 145: @hfphil / @kobe
 146: @leb3 / @leb2 / @leb4 / 🏹 bg=@leb4
@@ -187,7 +187,7 @@
 186: @fheart:z=.5,.3,2 / 🧅 🤏
 187: @bts:z=.5,.5,1.3 / @hyesoo:z=.55,.28,1.8 / @hyesoo2 / = / y=2010 bg=@hyesoo
 188: @nam1 / @nam2 / @twice / @playb
-189: 🥇 ❓ / 💬 💥 💬 / 📱 / ⚖️ 📱
+189: 🥇 ❓ bg=@issnimoy2 / 💬 💥 💬 / 📱 / ⚖️ 📱
 190: 🏆 🤫 / @issnimoy2
 191: @trekpanel y=1967 / @nimoy60 / @spock / = / 🪐
 192: @nimoy60:z=.5,.4,1.3 / 👽 👥 / 👋 ❓
@@ -214,8 +214,8 @@
 213: @potala2 / = / 😠 👑 bg=@potala2 / = / 👅 🖤 bg=@potala2
 214: 🪦 bg=@potala2 / 😨 bg=@potala2 / = / 👤 ❓ bg=@potala2
 215: T.wave bg=@potala / 👅 bg=@potala / @tongue / 🙅 bg=@potala / 👑 no bg=@potala
-216: 📖 🚓 / 👋 / ✅ 💡
-217: 💭 / T.wave / 👅 T.grin / 👹 no
+216: 📖 🚓 bg=@potala2 / @tongue notag / ✅ 💡 bg=@potala2
+217: 💭 bg=@potala2 / T.wave bg=@potala / 👅 T.grin bg=@potala / 👹 no bg=@potala
 218: @el_ears
 219: world=30,-19,Zimbabwe / @el_herd n=9:elephants / doc=Multimodal_communication_and_audience_directedness_in_the_greeting_behaviour_of_semi-captive_African_savannah_elephants|Communications_Biology,_2024 / =
 220: @el_ears / @el_rumble / @el_touch

@@ -1,6 +1,6 @@
 # Why Celebrities' Greetings Are Super Weird
 
-**File:** `greetings-youtube.mp4` (too big for GitHub; `greetings-phone.mp4` is the light copy; `full.sh` makes the full one again) · 1920x1080 · 22 minutes · English · subtitles: `captions.srt` · covers: `thumb1.jpg`, `thumb2.jpg`
+**File:** `greetings-youtube.mp4` (too big for GitHub; `full2.sh` makes it again) · 1920x1080 · 22 minutes · English · subtitles: `captions.srt` · covers: `thumb3.jpg` (best), `thumb4.jpg`; cartoon ones: `thumb1.jpg`, `thumb2.jpg`
 
 ## Title
 Why Celebrities' Greetings Are Super Weird
@@ -49,14 +49,17 @@ Elephants: Eleuteri et al. 2024, Communications Biology
 Chimpanzees: van Leeuwen et al. 2012 and 2023
 Parasocial: Horton & Wohl 1956, Psychiatry
 Handshake and the brain: Dolcos et al. 2012, Journal of Cognitive Neuroscience
-All characters are ours. Real events are acted out by our own paper characters.
+Photo and clip credits: on screen with each picture, full list in the pinned comment. The paper characters are ours.
 
 #celebrities #greetings #history
 
+## Pinned comment
+Paste all of `credits-comment.txt`. The free licences ask for the author's name, so do not skip it. `credits.txt` has the exact file names.
+
 ## Upload settings
 - Category: Education. Not made for kids. Language: English. Upload `captions.srt` as English subtitles.
-- The voice is AI-made. YouTube's "altered content" question is about realistic scenes; this is clearly a cartoon collage, so "No" fits. If you are unsure, "Yes" does no harm.
-- Do not write a real celebrity's name in the title or cover: the video is about the habit, not about one person.
+- The voice is AI-made. YouTube's "altered content" question is about realistic scenes; ours shows real photos with their real captions and obvious cartoons, nothing faked, so "No" fits. If you are unsure, "Yes" does no harm.
+- Do not write a real celebrity's name in the title: the video is about the habit, not about one person. The people in the photos do not endorse the channel.
 
 ## Said carefully on purpose
 - Air kiss and make-up: one anthropologist's account. High five: the origin is disputed. Handshake and weapons: a theory. Tongue greeting: a legend. Keanu Reeves: nobody knows his reason.

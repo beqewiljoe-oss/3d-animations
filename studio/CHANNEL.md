@@ -18,3 +18,10 @@
 - Horizontal 1920x1080, paper collage, not 3D: `long/<name>/`. `script.txt` holds everything: one line per sentence, `text ~ pictures`, shots split by ` / `, `*words*` land as paper strips.
 - Steps: `voice.py` (9 requests) -> `align.py` -> `build.py` -> `props.py <emoji folder>` -> `poses.sh` -> `sound.py` -> `full.sh <work folder>` (background, about 30 min). `render.js <out> 0 0 t,t,t` gives stills.
 - Emoji folder: `npm i @lobehub/fluent-emoji-3d` (MIT), `node_modules/@lobehub/fluent-emoji-3d/assets`.
+
+## Pictures in long videos (owner's rule, January 2027)
+- Show the real thing. When the voice says "air kiss", the viewer sees real famous people air kissing. Cartoons only for jokes and for Temur's story.
+- Steps after `build.py`: `real/collect.py` (searches Wikimedia Commons, free licences only) -> `real/sheet.py` (look and choose) -> `real/media.txt` (one line per photo or clip) -> `real/prep.py` -> `real/cut.txt` (which picture on which sentence) -> `recut.py` -> `stills.sh` -> `sound.py` -> `credits.py` -> `full2.sh`.
+- Name people only when the photo's own title or category names them. Every picture has its author on screen and in the pinned comment.
+- YouTube moments: the owner sends the clip; it is used short, without its sound, under our own explanation, with its source on screen. Selectively, not everywhere.
+- YouTube files cannot be downloaded from the cloud session.
