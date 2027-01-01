@@ -1,0 +1,13 @@
+airkiss | b:air kiss | b:cheek kiss celebrity red carpet | b:actors kissing cheek film festival | o:air kiss celebrities | o:red carpet cheek kiss | b:actress kiss on cheek premiere
+airkissv | v:cheek kiss | v:red carpet premiere | v:film festival stars arriving | v:hollywood premiere
+bise | b:la bise cheek kiss greeting | b:Macron Merkel kiss | b:Brezhnev Honecker kiss | b:East Side Gallery Bruderkuss | b:Bundesarchiv Breschnew Honecker Kuss
+makeup | b:makeup artist actress | b:Marilyn Monroe premiere | b:Hollywood 1950s actress makeup | b:fashion model 1950s | v:makeup applying actress | v:fashion show backstage
+keanu | b:Keanu Reeves fans | b:Keanu Reeves | o:Keanu Reeves fan photo | b:celebrity selfie with fans | v:Keanu Reeves
+handshake | b:Shalmaneser III Marduk-zakir-shumi handshake relief | b:Theodore Roosevelt shaking hands | b:celebrity handshake | b:handshake greek stele dexiosis | v:handshake | v:Theodore Roosevelt
+fist | b:Obama fist bump | b:Howie Mandel | b:fist bump celebrity | b:fist bump athletes | v:fist bump | b:bacteria scanning electron microscope
+high5 | b:Dusty Baker Dodgers | b:Glenn Burke | b:Dodger Stadium 1977 | b:LeBron James teammates | b:high five basketball | v:high five | v:basketball NBA
+royal | b:Queen Elizabeth II waving | b:curtsy Queen Elizabeth | b:Princess Anne | b:Kate Princess of Wales greeting crowd | b:Queen Elizabeth handshake celebrity | v:Queen Elizabeth II visit | v:royal wave
+signals | b:finger heart kpop | b:Kim Hye-soo | b:Nam Woo-hyun | b:Leonard Nimoy Vulcan salute | b:Leonard Nimoy Spock | b:Celia Lovsky | b:priestly blessing hands kohanim | v:finger heart | v:kpop fans
+world | b:hongi greeting | b:hongi Obama OR Clinton OR prince | b:Tibetan tongue greeting | b:elephants greeting trunks | b:chimpanzee grooming | v:hongi | v:elephants greeting | v:chimpanzee grooming
+fans | b:fans crowd celebrity autograph | b:paparazzi red carpet photographers | b:family watching television 1950s | b:concert crowd stadium | v:concert crowd | v:television 1950s family | v:paparazzi
+hug | b:celebrities hugging award | b:actors hug premiere | o:celebrity hug red carpet | b:Obama hug celebrity | v:hug greeting

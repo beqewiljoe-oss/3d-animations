@@ -1,0 +1,21 @@
+0: @jackman / @jackman:z=.42,.24,2.1,0:o=.415,.25,.05
+1: @v_musk / @keanu2:z=.5,.55,1.7:o=.5,.6,.07
+2: @obfist:z=.52,.36,2,.1 / @biden:z=.5,.65,1.8
+3: @takei1 @wed47 @mendes @hyesoo @obhigh @hongi2 seq notag / @takei2 @mendes @qberlin prints
+4: T.wave / T.smile 🧦 🍜
+5: T.shock ✉️ bg=@oscars88 / @v_emmy
+6: T.grin 🎁 bg=@oscars88 / T.sad ❓ bg=@oscars88 / @tcwave
+7: T.think bg=@dolce / @dolce flash / 📱 T.sad laugh
+8: @v_dickson / @sunak @keanu2 notag / @kobe @qberlin notag / @qcoach:z=.28,.55,2:o=.19,.55,.07
+9: @wang / meter=5 / meter=0 / meter=10
+10: T.smile 🚪 bg=@v_emmy / T.shock G.grin bg=@v_emmy
+11: @relief / @handkiss @fistnasa @kane @issnimoy @macron seq notag / T.think ❓ / T.up
+12: title
+13: @erw / @sunak / @charles:z=.42,.35,1.9,.05 / @jackman:z=.43,.28,1.9,.05 / @sunak:z=.44,.35,2.2,0:o=.45,.33,.05
+16: @klum / = / @lucille / T.shock 💼
+18: @juliana / 💔 no / @mk1
+19: @mk3 / @mk2 n=2:hours / @mk1 @mk5
+20: K.grin bg=@erw / K.kiss L.shock bg=@erw
+25: @tcfan2 / @paps1 n=400:people-in-one-night
+28: @gyll / @esc62 / @tcfan1
+36: meter=4 bg=@sunak / @obamawk / @mk1

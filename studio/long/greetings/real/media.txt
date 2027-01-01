@@ -1,0 +1,183 @@
+# intro + air kiss
+jackman | airkiss#82 | .43,.28 | Hugh_Jackman_&_Aisha_Tyler|San_Diego,_2015
+sethg | airkiss#95 | .42,.4 | Seth_Green_&_Alex_Borstein|Comic-Con,_2011
+macron | airkiss#102 | .47,.28 | Emmanuel_Macron|Ursula_von_der_Leyen
+g7 | airkiss#48 | .5,.42 | G7_summit|Hiroshima,_2023
+obamawk | airkiss#176 | .5,.25 | The_Obamas_meet|William,_Kate_&_Harry,_2016
+lucille | airkiss#115 | .5,.3 | Lucille_Ball|Milton_Berle,_1960
+bushkiss | airkiss#107 | .48,.35 | George_W._Bush|Washington,_2018
+sunak | airkiss#195 | .43,.35 | Rishi_Sunak|Olena_Zelenska,_2023
+charles | airkiss#177 | .42,.35 | King_Charles_III|Buckingham_Palace,_2023
+cannes | airkiss#178 | .5,.42 |
+mendes | airkiss#32 | .5,.25 | Eva_Mendes|Venice,_2009
+kruger | airkiss#37 | .6,.4 | Diane_Kruger|
+klum | airkiss#42 | .5,.15 | Heidi_Klum|
+dw1 | airkiss#0 | .5,.25 |
+dw2 | airkiss#1 | .5,.25 |
+dw3 | airkiss#2 | .5,.25 |
+dw4 | airkiss#3 | .5,.25 |
+dw5 | airkiss#4 | .5,.25 |
+dw6 | airkiss#5 | .5,.25 |
+esc62 | airkiss#103 | .5,.35 | Eurovision|1962
+beatrix | airkiss#198 | .5,.4 | Princess_Beatrix|1960s
+handkiss | airkiss#202 | .53,.38 | Queen_Margrethe_II|State_visit
+juliana | airkiss#70 | .6,.35 |
+giro | airkiss#184 | .45,.25 |
+pope | airkiss#126 | .48,.3 | Pope_Francis|Cristina_Fernández
+erw | redc#108 | .3,.25 | Evan_Rachel_Wood|Tribeca,_2009
+dolce | redc#124 | .5,.5 | La_Dolce_Vita|1960
+paps1 | redc#120 | .5,.45 |
+paps2 | redc#96 | .55,.45 |
+paps3 | redc#98 | .5,.4 |
+paps4 | redc#100 | .4,.4 |
+cannesrc | redc#106 | .5,.3 |
+oscars88 | redc#30 | .5,.5 | The_Oscars|1988
+oscars90 | redc#4 | .5,.5 | The_Oscars|1990
+gyll | airkiss#67 | .48,.3 | Jake_Gyllenhaal|
+tc1 | redc#145 | .5,.25 |
+tc2 | redc#152 | .35,.2 |
+tc3 | redc#155 | .4,.2 |
+tc4 | redc#156 | .5,.25 |
+tcwave | redc#151 | .4,.35 | Tom_Cruise|Japan_premiere
+tcwave2 | redc#184 | .45,.35 |
+tcfan1 | redc#164 | .5,.35 | Tom_Cruise|
+tcfan2 | redc#165 | .5,.35 |
+tcfan3 | redc#167 | .5,.35 |
+tcfan4 | redc#176 | .5,.35 |
+tcshake | redc#179 | .5,.5 | Tom_Cruise|
+mk1 | make#31 | .45,.45 |
+mk2 | make#16 | .48,.35 |
+mk3 | make#9 | .5,.35 |
+mk4 | make#3 | .5,.35 |
+mk5 | make#18 | .5,.55 |
+mkman | make#8 | .4,.35 |
+# hover hand
+keanu1 | keanu#0 | .45,.4 | Keanu_Reeves|2019
+keanu2 | keanu#9 | .45,.38 | Keanu_Reeves|2019
+keanu3 | keanu#16 | .5,.35 |
+keanu4 | keanu#29 | .4,.35 |
+keanu5 | keanu#14 | .5,.25 |
+keanu6 | keanu#33 | .45,.3 |
+keanu7 | keanu#1 | .5,.4 |
+keanu8 | keanu#22 | .5,.75 |
+keanu9 | keanu#10 | .5,.35 |
+keanu10 | keanu#95 | .47,.2 | Keanu_Reeves|Los_Angeles,_June_2019
+keanu11 | keanu#96 | .45,.25 |
+keanu12 | keanu#48 | .5,.3 |
+keanu13 | keanu#34 | .5,.35 |
+keanu14 | keanu#26 | .45,.3 |
+keanu15 | keanu#25 | .55,.42 |
+# handshake
+relief | relief#3 | .53,.45 | Shalmaneser_III|Assyria,_9th_century_BC
+relief2 | relief#0 | .5,.45 |
+trcrowd | relief#13 | .5,.6 | Theodore_Roosevelt|
+trshake | relief#22 | .35,.35 | Theodore_Roosevelt|
+trhorse | relief#21 | .6,.35 |
+trface | relief#25 | .5,.35 | Theodore_Roosevelt|
+trtrain | relief#17 | .5,.5 |  | crop=.04,.06,.485,.94
+biden | handv#45 | .5,.4 |
+macmat | handv#115 | .5,.4 | Emmanuel_Macron|
+merkel | handv#101 | .5,.4 | Angela_Merkel|
+obshake | relief#7 | .5,.4 |
+handcl | handv#87 | .5,.5 |
+handcl2 | handv#58 | .5,.5 |
+carter | handv#89 | .5,.4 | Jimmy_Carter|
+lula | handv#99 | .5,.4 |
+putin | handv#111 | .5,.4 |
+hand3 | handv#64 | .5,.4 |
+# fist bump
+obfist | hug100#6 | .5,.35 | Barack_Obama|White_House,_2009
+howdeal | fist#112 | .2,.3 | Howie_Mandel|Deal_or_No_Deal
+howface | fist#111 | .5,.4 | Howie_Mandel|
+howstage | fist#96 | .5,.25 | Howie_Mandel|
+howagt | fist#91 | .45,.35 |
+howagt2 | fist#88 | .45,.3 | America's_Got_Talent|2022
+howguest | fist#103 | .5,.35 |
+luka | fist#74 | .45,.15 | Luka_Dončić|Dallas,_2018
+lebfist | fist#47 | .5,.2 | LeBron_James|
+fist1 | fist#20 | .45,.35 |
+fist2 | fist#2 | .5,.35 |
+fist3 | fist#38 | .45,.5 |
+fist4 | fist#9 | .5,.45 |
+fistnasa | fist#28 | .5,.4 | NASA|SpaceX_Crew-4
+fistdarth | fist#33 | .5,.35 |
+fistrope | fist#27 | .5,.4 |
+fistcorona | fist#62 | .55,.4 |
+fistkid | fist#10 | .5,.4 |
+# high five
+obhigh | high5#23 | .5,.35 | Barack_Obama|2009
+kobe | high5#84 | .62,.1 | Kobe_Bryant|Derek_Fisher,_2012
+wade | high5#79 | .47,.2 | Dwyane_Wade|Chris_Bosh,_2010
+kane | high5#91 | .5,.3 | Harry_Kane|World_Cup_2018
+lindor | high5#145 | .5,.22 | Francisco_Lindor|2017
+dugout | high5#38 | .45,.35 |
+bakercard | high5#161 | .5,.4 | Dusty_Baker|Los_Angeles_Dodgers,_1976
+baker91 | high5#153 | .5,.35 | Dusty_Baker|1991
+lakob | high5#172 | .5,.2 | Kobe_Bryant_&_Barack_Obama|2010
+cpaul | high5#80 | .5,.4 | Chris_Paul|
+bogut | high5#68 | .4,.25 |
+hfcat | high5#103 | .5,.2 |
+hfjays | high5#108 | .5,.35 |
+hfvolley | high5#52 | .45,.3 |
+hfkid | high5#13 | .45,.5 |
+hfteam | high5#99 | .5,.4 |
+hfphil | high5#128 | .6,.3 |
+hfmarine | high5#170 | .5,.4 |
+# vulcan
+takei1 | vulcan#27 | .5,.4 | George_Takei|Star_Trek
+takei2 | vulcan#17 | .5,.35 | George_Takei|Star_Trek
+takei3 | vulcan#31 | .5,.4 |
+trekpanel | vulcan#8 | .5,.45 | Star_Trek_cast|San_Diego
+nimoy60 | vulcan#50 | .5,.38 | Leonard_Nimoy|1960s
+nimoyhand | vulcan#54 | .5,.6 | Leonard_Nimoy|his_handprints
+spock | vulcan#55 | .5,.35 | Mister_Spock|Star_Trek,_1966
+lovsky | vulcan#59 | .6,.4 | Celia_Lovsky|1954
+issnimoy | vulcan#9 | .4,.5 | Astronaut_Terry_Virts|salutes_Nimoy_from_orbit
+heatvulc | vulcan#2 | .5,.5 |
+nimoy11 | hug100#4 | .5,.4 | Leonard_Nimoy|2011
+issnimoy2 | hug100#2 | .4,.45 |
+wang | vulcan#15 | .45,.25 |
+adamn | vulcan#6 | .5,.35 |
+# royal
+coron | royal#14 | .45,.25 | Elizabeth_II|Coronation_Day,_1953
+wed47 | royal#19 | .5,.38 | Princess_Elizabeth_&_Philip|1947
+q70 | royal#13 | .5,.5 | Elizabeth_II|Australia,_1970
+qberlin | royal#10 | .45,.3 | Elizabeth_II|Berlin,_2015
+qcoach | royal#35 | .4,.35 | Elizabeth_II|London,_2012
+qbalc | royal#41 | .35,.45 | Platinum_Jubilee|2022
+q2018 | royal#9 | .5,.4 | Elizabeth_II|her_92nd_birthday
+qplane | royal#44 | .45,.25 | Elizabeth_II_&_Philip|Australia,_1954
+qgreen | royal#49 | .6,.4 |
+qstad | royal#25 | .7,.55 |
+qcar | hug100#7 | .5,.45 |
+anne86 | royal#55 | .28,.3 | Princess_Anne|1986
+anne2 | royal#61 | .42,.4 | Princess_Anne|
+qberlin2 | royal#12 | .38,.4 |
+# hearts, hongi, others
+hyesoo | heart#10 | .55,.25 | Kim_Hye-soo|
+hyesoo2 | heart#12 | .5,.4 | Kim_Hye-soo|
+fheart | heart#4 | .5,.35 |
+fheart2 | heart#1 | .5,.45 |
+hongi1 | hongi#14 | .5,.45 |
+hongi2 | hongi#32 | .53,.4 |
+hongi3 | hongi#4 | .5,.35 |
+hongi4 | hongi#21 | .5,.4 |
+hongi5 | hongi#29 | .5,.35 |
+hongi6 | hongi#24 | .5,.45 |
+hongi7 | hongi#28 | .5,.35 |
+hongi8 | hongi#15 | .5,.35 |
+stamp68 | bruder#6 | .5,.5 | Soviet_stamp|1968
+brez67 | bruder#2 | .4,.4 |
+# clips
+v_beast | v:src/fidias480.webm@23.9+3.0 | .5,.4 | MrBeast|hugging_Fidias | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_zach | v:src/fidias480.webm@75.6+2.6 | .5,.4 | Zach_King| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_stiller | v:src/fidias480.webm@484.9+1.6 | .4,.4 | Ben_Stiller|The_Emmys | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_ljj | v:src/fidias480.webm@510.9+1.5 | .4,.4 | Lee_Jung-jae|Squid_Game | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_nye | v:src/fidias480.webm@566.4+2.2 | .6,.4 | Bill_Nye| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_emmy | v:src/fidias480.webm@556.4+3.8 | .5,.45 | Emmy_Awards_party|Los_Angeles | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_musk | v:src/fidias480.webm@1175+4.0 | .6,.4 | Elon_Musk| | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_musk2 | v:src/fidias480.webm@1183.8+2.6 | .6,.4 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_group | v:src/fidias480.webm@114.5+5.0 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_purple | v:src/fidias480.webm@459.5+4.0 | .5,.45 | | crop=.045,.09,.955,1 credit=Fidias_/_CC_BY_3.0
+v_1892 | v:src/handshake1892.webm@0+3.0 | .5,.45 | Real_film|1892 | credit=Dickson_&_Heise,_1892_/_public_domain
+v_dickson | v:src/dickson.webm@0.3+2.6 | .5,.4 | Dickson_Greeting|1891 | credit=W.K.L._Dickson,_1891_/_public_domain
