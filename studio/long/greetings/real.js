@@ -7,7 +7,7 @@ window.load=(f,m,md,geo)=>{MD=md;GEO=geo;const seen={};
     if(q=x.match(/^(tag|map|world|doc)=(.*)$/)){s.mo[q[1]]=q[2];return 0}
     if(/^rank=\d+:@/.test(x)){const a=x.slice(5).split(':');s.mo.rank=a;s.ph=[{id:a[1].slice(1)}];return 0}
     if(/^(seq|prints|full|notag|slow|flash|side|cut|dark)$/.test(x)){s.mo[x]=1;return 0}return 1});
-    s.ph.forEach(p=>{if(!p.z)return;if(p.o){p.z[2]=Math.min(p.z[2],2);return}const b=f.s[i-1],same=b&&b.ph&&b.ph.some(q=>q.id==p.id&&!q.z);if(same&&s.ph.length==1)p.z[2]=Math.min(p.z[2],1.45);else delete p.z});
+    s.ph.forEach(p=>{if(!p.z)return;if(p.o){p.z[2]=Math.min(p.z[2],2);return}delete p.z});
     s.real=!!(s.ph.length||s.mo.map||s.mo.world||s.mo.doc);
     s.ph.forEach(p=>{const t=MD[p.id].tag;if(t&&!s.mo.notag&&!s.mo.seq&&(seen[p.id]==null||s.t-seen[p.id]>40))p.tag=t;seen[p.id]=s.e})});
   load1(f,m);f.s.forEach(s=>{const p=F.s[s.i-1];s.nl=!p||p.li!=s.li})};
@@ -38,7 +38,7 @@ function scene(s,t){const u=t-s.t,d=s.e-s.t,P=s.ph,n=P.length,full=[0,0,1920,108
   if(s.mo.rank)return rank2(s,u,d);
   if(s.mo.seq){const i=Math.min(n-1,Math.floor(u/Math.max(.16,Math.min(.5,d/n))));const f=pic({...P[i]},full,u,d,{still:1});out+=box(full,f.h)+shade;ring(P[i],f,u);if(s.mo.tag)tag(s.mo.tag,u);return 'low'}
   if(n==1&&!s.mo.prints){const p=P[0],m=MD[p.id];
-    if(!s.mo.full&&(s.mo.side&&!p.z||m.w/m.h<1.1)||m.small&&!s.mo.full){const dir=s.li%2?1:-1,q=eo(u/.32),H=Math.min(930,1080/(m.w/m.h)),w=H*m.w/m.h,hasT=LN[s.li].st.some(q=>q.t<s.e-.15&&LN[s.li].st.filter(z=>z.t<s.e-.15).pop().g==q.g)||s.op.n||s.op.y,cx=hasT?960+dir*430:960,b=[cx-w/2,540-H/2,w,H];out+=blur(p.id);const f=pic(p,[0,0,w,H],u,d);out+=`<div style="position:absolute;left:${b[0]-16}px;top:${b[1]-16}px;padding:16px;width:${w+32}px;height:${H+32}px;background:#fbf6ea;box-shadow:0 26px 60px rgba(0,0,0,.5);transform:translateX(${((1-q)*dir*900).toFixed(1)}px) rotate(${(dir*(1.5-.12*u)).toFixed(2)}deg)"><div style="position:relative;width:${w}px;height:${H}px;overflow:hidden">${f.h}</div></div>`;
+    if(!s.mo.full&&(s.mo.side&&!p.z||m.w/m.h<1.1)||m.small&&!s.mo.full){const dir=s.li%2?1:-1,q=eo(u/.32),hasT=LN[s.li].st.some(q=>q.t<s.e-.15&&LN[s.li].st.filter(z=>z.t<s.e-.15).pop().g==q.g)||s.op.n||s.op.y,H=Math.min(930,(hasT?880:1080)/(m.w/m.h)),w=H*m.w/m.h,cx=hasT?960+dir*430:960,b=[cx-w/2,540-H/2,w,H];out+=blur(p.id);const f=pic(p,[0,0,w,H],u,d);out+=`<div style="position:absolute;left:${b[0]-16}px;top:${b[1]-16}px;padding:16px;width:${w+32}px;height:${H+32}px;background:#fbf6ea;box-shadow:0 26px 60px rgba(0,0,0,.5);transform:translateX(${((1-q)*dir*900).toFixed(1)}px) rotate(${(dir*(1.5-.12*u)).toFixed(2)}deg)"><div style="position:relative;width:${w}px;height:${H}px;overflow:hidden">${f.h}</div></div>`;
       const g={...f,at:(a,c)=>{const z=f.at(a,c);return[z[0]+b[0],z[1]+b[1]]}};ring(p,g,u);tag(s.mo.tag||p.tag,u,64,58,dir>0?'l':'r');s.dir=dir;return hasT?'side':'low'}
     const f=pic(p,full,u,d);out+=box(full,f.h)+shade;ring(p,f,u);tag(s.mo.tag||p.tag,u);return 'low'}
   if(n==2&&!s.mo.prints){P.forEach((p,i)=>{const q=i?eo((u-.1)/.28):1,b=[i?970:0,0,950,1080],f=pic(p,b,u,d);out+=`<div style="position:absolute;inset:0;transform:translateX(${((1-q)*(i?980:-980)).toFixed(0)}px)">${box(b,f.h)}</div>`;if(q>=1)ring(p,f,u);p.b=b});out+=`<div style="position:absolute;left:950px;top:-20px;width:20px;height:1120px;background:#fbf6ea"></div>`+shade;tag(P[0].tag,u,44,50);tag(P[1].tag,u-.15,44,50,'r');return 'low'}
