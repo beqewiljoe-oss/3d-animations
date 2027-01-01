@@ -1,5 +1,5 @@
 #!/bin/bash
-# v2 film (real photos and clips), 24 pictures a second, pieces of 50 s; finished pieces are kept. bash full2.sh <work folder> [pieces to redo]
+# v2 film (real photos and clips), 24 pictures a second, pieces of 50 s; finished pieces are kept, so use a NEW folder after changes. bash full2.sh <work folder> [pieces to redo]
 cd "$(dirname "$0")"; export NODE_PATH=$(npm root -g); O=$1; mkdir -p $O; T=$(python3 -c "import json,math;print(math.ceil(json.load(open('film2.json'))['total']*24))"); shift; for p in "$@"; do rm -f $O/p$p.mp4; done
 for ((a=0,i=100;a<T;a+=1200,i++)); do [ -f $O/p$i.mp4 ] && continue; rm -rf $O/f; b=$((a+1200)); W=4 node render2.js $O/f $a $b || exit 1
  n=$(ls $O/f/*.jpg | wc -l); w=$((T-a<1200?T-a:1200)); [ $n -eq $w ] || { echo "piece $i: $n of $w frames, stopped"; exit 1; }
