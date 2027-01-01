@@ -1,9 +1,9 @@
 0: @jackman / @jackman:z=.43,.25,2,0:o=.43,.27,.05
-1: @v_musk / @keanu2:z=.5,.55,1.7:o=.5,.6,.07 w=NO_touching
+1: @v_musk / @keanu2:z=.5,.5,1.2:o=.5,.6,.07 w=NO_touching
 2: @obfist:z=.53,.3,1.7,.1 / @biden:z=.5,.65,1.8
 3: @takei1 @wed47 @mendes @hyesoo @obhigh @hongi2 seq notag / @takei2 @mendes @qberlin prints notag
 4: T.wave / T.smile 🧦 🍜
-5: T.shock ✉️ bg=@v_purple / @v_emmy
+5: T.shock ✉️ bg=@oscars90 / @v_emmy
 6: T.grin 🎁 bg=@v_emmy / T.sad ❓ bg=@v_emmy / @lakob @tcwave seq notag
 7: T.think bg=@dolce / @dolce flash / 📱 T.sad laugh
 8: @v_dickson / @sunak @keanu2 notag w=- new / @kobe @qberlin notag / @qcoach:z=.28,.55,2:o=.19,.55,.07 new w=Not_an_arm

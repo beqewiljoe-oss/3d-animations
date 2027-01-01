@@ -24,4 +24,6 @@
 - Steps after `build.py`: `real/collect.py` (searches Wikimedia Commons, free licences only) -> `real/sheet.py` (look and choose) -> `real/media.txt` (one line per photo or clip) -> `real/prep.py` -> `real/cut.txt` (which picture on which sentence) -> `recut.py` -> `stills.sh` -> `sound.py` -> `credits.py` -> `full2.sh`.
 - Name people only when the photo's own title or category names them. Every picture has its author on screen and in the pinned comment.
 - YouTube moments: the owner sends the clip; it is used short, without its sound, under our own explanation, with its source on screen. Selectively, not everywhere.
+- **Few zooms (owner's rule):** pictures stand still or glide a few pixels sideways. No zoom-in, no zoom punch on a cut, no pumping words. A closer crop is a straight cut, only after the whole picture was seen or with a yellow circle on the detail. Maps keep one size and one place.
+- Sound effects: real recordings in `sfx/real/` (all CC0, list in its `SOURCES.md`). Camera click = photos, paper = prints and words, few whooshes. Gumroad packs need the owner to download them (human check and an email at the checkout); read the licence, and do not commit packs that forbid sharing: this repo is public.
 - YouTube files cannot be downloaded from the cloud session.
