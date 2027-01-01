@@ -1,7 +1,9 @@
 """voice + music (music.py) + effects -> audio.wav (-14 LUFS)"""
 import os,json,re,subprocess,numpy as np,soundfile as sf
 from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
-D=os.path.dirname(os.path.abspath(__file__)); SR=48000; F=json.load(open(D+'/film2.json')); N=int(F['total']*SR); rng=np.random.default_rng(3)
+D=os.path.dirname(os.path.abspath(__file__)); SR=48000; F=json.load(open(D+'/film2.json')); POP=os.environ.get('POP','A'); END=float(os.environ.get('END',0)); OUT=os.environ.get('OUT',D+'/audio.wav')  # POP: A soft pop, B soft swipe, C words silent
+if END: F.update(total=END,s=[s for s in F['s'] if s['t']<END],ch=[c for c in F['ch'] if c['t']<END])
+N=int(F['total']*SR); rng=np.random.default_rng(3)
 v,_=sf.read(D+'/voice.wav'); v=resample_poly(v,2,1)[:N]; v=np.pad(v,(0,N-len(v))); v=sosfilt(butter(2,75,'hp',fs=SR,output='sos'),v)
 fx=np.zeros((N+SR*4,2),np.float32); mu=np.zeros((N+SR*8,2),np.float32); X={}
 def load(n):
@@ -19,29 +21,34 @@ def r(n,t,db,pan=0,rate=None,peak=0):
     c=[k for k in R if re.fullmatch(n+r'\d*',k)]; c=[k for k in c if k!=last1.get(n)] or c; k=c[int(rng.integers(len(c)))]; last1[n]=k; rate=rate or rng.uniform(.96,1.05)
     if 'r:'+k not in X: q,_=sf.read(f'{D}/../../sfx/real/{k}.wav'); X['r:'+k]=q/np.abs(q).max()
     ply('r:'+k,t-(R[k]['peak']/rate if peak else 0),db,pan,rate)
-last=-9; prev=None
+last=lastp=-9; prev=None
+def p2(t):
+    n=('swipe' if POP=='B' else 'pop')+str(int(rng.integers(1,6 if POP=='B' else 5)))
+    if 'p:'+n not in X: q,_=sf.read(f'{D}/../../sfx/pops/{n}.wav'); X['p:'+n]=q/np.sqrt(np.mean(q**2))*.18
+    ply('p:'+n,t-(.045 if POP=='B' else .01),-17 if POP=='B' else -15,rng.uniform(-.15,.15),rng.uniform(.95,1.06))
 for s in F['s']:
     o=' '.join(s['x']); t=s['t']; d=s['e']-t; new=s['li']!=prev
-    for i,(a,w) in enumerate(s['st']): r('place',a,-17,(-.2,.2,0)[i%3])            # a word strip is put down
+    for i,(a,w) in enumerate(s['st']):   # words popping up: very soft, never two within 1.5 s
+        if POP!='C' and a-lastp>1.5: p2(a); lastp=a
     real='@' in re.sub(r'bg=@\S+','',o) or re.search('map=|world=|doc=',o); ph=len(re.findall(r'(?:^| )@',o)); seen=0
     if 'title' in s['x']: r('whoosh_deep',t+.05,-13,0,1,1); r('impact_low',t+.25,-11,0,1); seen=1
     elif real:
-        if 'flash' in s['x']: r('shutter',t,-11); seen=1
+        if 'flash' in s['x']: r('shutter',t,-15); seen=1
         elif 'seq' in s['x']:
-            q=min(.5,max(.16,d/ph)); [r('shutter',t+q*i,-17,rng.uniform(-.3,.3)) for i in range(ph) if q*i<d-.05]; seen=1
+            q=min(.5,max(.16,d/ph)); [r('shutter',t+q*i,-22,rng.uniform(-.3,.3)) for i in range(ph) if q*i<d-.05]; seen=1
         elif 'rank=' in o: pass
-        elif ph>2 or 'prints' in s['x']: [r('slide',t+i*min(.3,d/ph*.55),-16,-.5+i/ph) for i in range(ph)]; seen=1
-        elif ph==2: r('shove',t+.1,-18,.3); seen=1
-        if re.search(r':o=',o): r('scratch',t+.42,-19)
+        elif ph>2 or 'prints' in s['x']: [r('slide',t+i*min(.3,d/ph*.55),-21,-.5+i/ph) for i in range(ph)]; seen=1
+        elif ph==2: r('shove',t+.1,-23,.3); seen=1
+        if re.search(r':o=',o): r('scratch',t+.42,-25)
         if 'map=' in o or 'world=' in o: r('flip',t,-18); r('drop',t+.5,-19); seen=1
         if 'doc=' in o: r('bookplace',t+.2,-15); seen=1
     if new and prev is not None and not seen and t-last>7 and 'rank=' not in o: r('whoosh',t,-23,rng.uniform(-.4,.4),None,1); last=t   # few whooshes: only when a new thought starts
     n=0 if real else len([x for x in s['x'] if not re.match(r'^[a-z]+(=|$)',x)])
-    if n: ply('pop',t+.03,-26,rng.uniform(-.4,.4),.92+.16*rng.random())
+    if n and new and POP!='C' and t-lastp>1.5: p2(t+.05); lastp=t   # cartoon scene: only the first picture of a sentence
     if 'quake' in s['x']: r('boom_bright',t,-11,0,1)
     if 'hit' in s['x']: r('whoosh',t+.14,-19,0,None,1); r('punch',t+.2,-12); r('soft',t+.21,-15)
     if 'fall' in s['x']: ply('down',t+.3,-24)
-    if 'no' in s['x']: r('scratch',t+.16,-16); r('scratch',t+.3,-16)
+    if 'no' in s['x']: r('scratch',t+.16,-22); r('scratch',t+.3,-22)
     if 'meter=' in o: [r('tick',t+.12+.07*i,-20,0,1+.05*i) for i in range(6)]; r('bell',t+.6,-24)
     if re.search(r'\bn=',o): [r('tick',t+.05*i,-24) for i in range(int(min(.7,d)/.05))]
     if '📸' in o or '📷' in o: r('shutter',t+.08,-13)
@@ -61,7 +68,7 @@ for ci,c in enumerate(F['ch']):
 fx=fx[:N]; mu=mu[:N]; f=int(1.5*SR); mu[-f:]*=np.linspace(1,0,f)[:,None]
 env=np.sqrt(np.maximum(1e-12,fftconvolve(v*v,np.ones(SR//4)/(SR//4),'same'))); duck=1-.5*np.clip(fftconvolve(env,np.ones(SR//3)/(SR//3),'same')/.05,0,1); mu*=duck[:,None]
 rm=lambda x:20*np.log10(np.sqrt(np.mean(x**2))+1e-9); vr=rm(v[np.abs(v)>.01]); mu*=10**((vr-19-rm(mu))/20); fx*=10**(1/20)
-m=np.repeat(v[:,None],2,1)*1.+mu+fx; pk=np.abs(m).max(); m=m/pk*.9; sf.write('/tmp/mix_long.wav',m.astype(np.float32),SR,subtype='FLOAT')
-j=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/mix_long.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; j=json.loads(j[j.rindex('{'):])
-subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/mix_long.wav','-af',f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}",'-ar','48000','-ac','2',D+'/audio.wav']); os.remove('/tmp/mix_long.wav')
-print('voice',round(vr,1),'music',round(rm(mu),1),'effects',round(rm(fx),1),'dB | in',j['input_i'],'out',subprocess.run(['ffmpeg','-hide_banner','-i',D+'/audio.wav','-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary')[-1].replace('\n',' ')[:260])
+m=np.repeat(v[:,None],2,1)*1.+mu+fx; pk=np.abs(m).max(); m=m/pk*.9; sf.write('/tmp/mix_long_'+POP+'.wav',m.astype(np.float32),SR,subtype='FLOAT')
+j=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/mix_long_'+POP+'.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; j=json.loads(j[j.rindex('{'):])
+subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/mix_long_'+POP+'.wav','-af',f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}",'-ar','48000','-ac','2',OUT]); os.remove('/tmp/mix_long_'+POP+'.wav')
+print('voice',round(vr,1),'music',round(rm(mu),1),'effects',round(rm(fx),1),'dB | in',j['input_i'],'out',subprocess.run(['ffmpeg','-hide_banner','-i',OUT,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary')[-1].replace('\n',' ')[:260])
