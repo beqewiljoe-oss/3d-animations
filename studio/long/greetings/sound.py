@@ -31,7 +31,7 @@ for s in F['s']:
     for i,(a,w) in enumerate(s['st']):   # words popping up: very soft, never two within 1.5 s
         if POP!='C' and a-lastp>1.5: p2(a); lastp=a
     real='@' in re.sub(r'bg=@\S+','',o) or re.search('map=|world=|doc=',o); ph=len(re.findall(r'(?:^| )@',o)); seen=0
-    if 'title' in s['x']: r('whoosh_deep',t+.05,-13,0,1,1); r('impact_low',t+.25,-11,0,1); seen=1
+    if 'title' in s['x']: r('whoosh_deep',t+.05,-19,0,1,1); r('impact_low',t+.25,-15,0,1); seen=1
     elif real:
         if 'flash' in s['x']: r('shutter',t,-15); seen=1
         elif 'seq' in s['x']:
